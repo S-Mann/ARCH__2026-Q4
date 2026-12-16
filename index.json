@@ -1,6 +1,6 @@
 {
   "archive": "2026-Q4",
-  "indexedAt": "2026-11-19T11:47:58.294674+00:00",
+  "indexedAt": "2026-12-16T22:52:00.177039+00:00",
   "leaflets": [
     {
       "file": "ALDI IE  - ALDI IE Thur 08 Oct.pdf",
@@ -1264,6 +1264,749 @@
           "name": "Irish Irish pro-rated pro-rated Whole Whole Chicken Chicken price price 1.2kg, 1.2kg, 81c. 81c. Crown Crown WAS WAS Broccoli Broccoli NOW NOW 350g, 350g, WAS WAS per per NOW NOW kg. kg. 99c, 99c, Roast Roast Potatoes Potatoes per per kg. kg. as as of of Feed Feed for for under under †Non-perishable Non-perishable products products have have been been",
           "price": "€1.78",
           "page": 20
+        }
+      ],
+      "tags": [
+        "2026",
+        "Q4",
+        "aldi"
+      ],
+      "archive": "2026-Q4"
+    },
+    {
+      "file": "ALDI IE  - ALDI IE Thurs 10 Dec _ Sun 13 Dec.pdf",
+      "path": "aldi/ALDI IE  - ALDI IE Thurs 10 Dec _ Sun 13 Dec.pdf",
+      "pageCount": 20,
+      "items": [
+        {
+          "name": "each Gaming Accessory,",
+          "price": "€12.99",
+          "page": 1
+        },
+        {
+          "name": "500g (€3.98 per kg) Red Grapes In store Thur Dec each Gaming Accessory,",
+          "price": "€2.89",
+          "page": 1
+        },
+        {
+          "name": "500g (€3.98 per kg) Red Grapes In store Thur Dec each Gaming Accessory,",
+          "price": "€1.99",
+          "page": 1
+        },
+        {
+          "name": "1kg Avocado Baby Potatoes 750g (92c per kg)",
+          "price": "€1.49",
+          "page": 2
+        },
+        {
+          "name": "1kg Baby Potatoes",
+          "price": "€0.99",
+          "page": 2
+        },
+        {
+          "name": "each Aldiamo Loose Apple",
+          "price": "€0.49",
+          "page": 2
+        },
+        {
+          "name": "each Aldiamo Loose Apple",
+          "price": "€0.29",
+          "page": 2
+        },
+        {
+          "name": "500g (€3.98 per kg) Red Grapes kg) each",
+          "price": "€2.89",
+          "page": 2
+        },
+        {
+          "name": "500g (€3.98 per kg) Red Grapes",
+          "price": "€1.99",
+          "page": 2
+        },
+        {
+          "name": "750g (92c per kg) Apple Red Onions",
+          "price": "€0.99",
+          "page": 2
+        },
+        {
+          "name": "750g (92c per kg) Red Onions",
+          "price": "€0.69",
+          "page": 2
+        },
+        {
+          "name": "kg) each Turnip GROWN IRELAND guaranteed fruit and",
+          "price": "€1.05",
+          "page": 2
+        },
+        {
+          "name": "each Turnip GROWN IRELAND IN guaranteed fruit and veg",
+          "price": "€0.69",
+          "page": 2
+        },
+        {
+          "name": "each Ready-to-Eat Avocado each",
+          "price": "€0.99",
+          "page": 2
+        },
+        {
+          "name": "each Ready-to-Eat Avocado",
+          "price": "€0.79",
+          "page": 2
+        },
+        {
+          "name": "200g (€4.95 per kg) Tenderstem Broccoli Specially Selected SAVERS CHRISTMAS",
+          "price": "€1.49",
+          "page": 2
+        },
+        {
+          "name": "200g (€4.95 per kg) Tenderstem Broccoli Specially Selected SAVERS CHRISTMAS",
+          "price": "€0.99",
+          "page": 2
+        },
+        {
+          "name": "kg) 500g (€7.98 per kg) Pork Rib Rack Fry Irish Sweet BBQ Irish Angus kg) (€13.17/€14.80 per kg)",
+          "price": "€4.79",
+          "page": 3
+        },
+        {
+          "name": "500g (€7.98 per kg) Pork Rib Rack Irish Sweet BBQ Angus",
+          "price": "€3.99",
+          "page": 3
+        },
+        {
+          "name": "kg) (€13.17/€14.80 per kg) or Plain. 227g/202g Choose from Garlic Peppercorn Sirloin Single Pack Steak",
+          "price": "€3.89",
+          "page": 3
+        },
+        {
+          "name": "(€13.17/€14.80 per kg) or Plain. 227g/202g Choose from Garlic Peppercorn Sirloin Single Pack Steak",
+          "price": "€2.99",
+          "page": 3
+        },
+        {
+          "name": "kg) 230g (€17.35 per kg) Salmon Fillets Fresh Skinless per kg) 523g (€5.72 per kg) Pork Loin Chops",
+          "price": "€4.99",
+          "page": 3
+        },
+        {
+          "name": "230g (€17.35 per kg) Salmon Fillets Fresh Skinless",
+          "price": "€3.99",
+          "page": 3
+        },
+        {
+          "name": "400g (€6.23 per kg) Thigh Fillets Irish Chicken",
+          "price": "€3.29",
+          "page": 3
+        },
+        {
+          "name": "400g (€6.23 per kg) Thigh Fillets Irish Chicken",
+          "price": "€2.49",
+          "page": 3
+        },
+        {
+          "name": "per kg) 523g (€5.72 per kg) Pork Loin Chops Garlic Peppercorn Irish Premium Pack Steak",
+          "price": "€3.49",
+          "page": 3
+        },
+        {
+          "name": "523g (€5.72 per kg) Pork Loin Chops Peppercorn Irish Premium",
+          "price": "€2.99",
+          "page": 3
+        },
+        {
+          "name": "(€11.15/€12.63 per kg) 340g/300g Meatballs/Stir Fry Specially Selected Irish Angus 400g (€6.23 per kg)",
+          "price": "€4.29",
+          "page": 3
+        },
+        {
+          "name": "(€11.15/€12.63 per kg) 340g/300g Meatballs/Stir Fry Specially Selected Irish Angus",
+          "price": "€3.79",
+          "page": 3
+        },
+        {
+          "name": "280g 280g (€12.46 (€12.46 per per kg) kg) or or Rosemary, Rosemary, Garlic Garlic Honey. Honey. Truffle, Truffle, Caramelised Caramelised Red Red Onion Onion Choose Choose from from Acacia Acacia Honey Honey Topped Baking Camembert",
+          "price": "€3.99",
+          "page": 4
+        },
+        {
+          "name": "280g 280g (€12.46 (€12.46 per per kg) kg) or or Rosemary, Rosemary, Garlic Garlic Honey. Honey. Truffle, Truffle, Caramelised Caramelised Red Red Onion Onion Choose Choose from from Acacia Acacia Honey Honey Topped Baking Camembert",
+          "price": "€3.49",
+          "page": 4
+        },
+        {
+          "name": "per per kg) kg) 200g 200g (€12.45 (€12.45 per per kg) kg) Cider Cider Vinegar. Vinegar. Leicester Leicester or or Red Red Leicester Leicester Chilli Chilli Onion Onion Wensleydale Wensleydale Cassis, Cassis, Bombay Bombay Red Red Mature Mature Choose Choose from from Pineapple Pineapple Cheddar, Cheddar, Crisps Speciality Cheese",
+          "price": "€2.99",
+          "page": 4
+        },
+        {
+          "name": "200g 200g (€12.45 (€12.45 per per kg) kg) Vinegar. Vinegar. Leicester Leicester or or Red Red Leicester Leicester Chilli Chilli Chutney. Chutney. Wensleydale Wensleydale Cassis, Cassis, Bombay Bombay Red Red Choose Choose from from Pineapple Pineapple Cheddar, Cheddar, Speciality Cheese",
+          "price": "€2.49",
+          "page": 4
+        },
+        {
+          "name": "kg) kg) 150g 150g (€6.60 (€6.60 per per kg) kg) Garlic Garlic Honey. Honey. or or Sea Sea Salt Salt Cider Cider Vinegar. Vinegar. Red Red Onion Onion Cheddar Cheddar Onion Onion Acacia Acacia Honey Honey Choose Choose from from Mature Mature Camembert Handcooked Crisps",
+          "price": "€1.49",
+          "page": 4
+        },
+        {
+          "name": "150g 150g (€6.60 (€6.60 per per kg) kg) Honey. Honey. or or Sea Sea Salt Salt Cider Cider Vinegar. Vinegar. Red Red Onion Onion Cheddar Cheddar Onion Onion Honey Honey Choose Choose from from Mature Mature Camembert Handcooked Crisps",
+          "price": "€0.99",
+          "page": 4
+        },
+        {
+          "name": "(€4.64/€3.25 per kg) 2.8-4kg Small Whole Turkey Oakhurst the savings.",
+          "price": "€15.99",
+          "page": 4
+        },
+        {
+          "name": "(€4.64/€3.25 per kg) 2.8-4kg Small Whole Turkey Oakhurst savings.",
+          "price": "€12.99",
+          "page": 4
+        },
+        {
+          "name": "(€4.00/€2.96 per kg) 4-5.4kg Medium Whole Turkey Oakhurst (€4.64/€3.25",
+          "price": "€19.99",
+          "page": 4
+        },
+        {
+          "name": "(€4.00/€2.96 per kg) 4-5.4kg Medium Whole Turkey Oakhurst (€4.64/€3.25 per",
+          "price": "€15.99",
+          "page": 4
+        },
+        {
+          "name": "(€4.07/€3.05 per kg) 5.4-7.2kg Large Whole Turkey Oakhurst (€4.00/€2.96 per kg)",
+          "price": "€26.99",
+          "page": 4
+        },
+        {
+          "name": "(€4.07/€3.05 per kg) 5.4-7.2kg Large Whole Turkey Oakhurst per kg)",
+          "price": "€21.99",
+          "page": 4
+        },
+        {
+          "name": "Thur Dec Wed Dec. Offer available from x 500ml (€3.50 per litre) Heineken deposit +€1.50",
+          "price": "€17.50",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Wed Dec. Offer available from x 500ml (€3.60 per litre) Coors deposit +€1.50",
+          "price": "€18.00",
+          "page": 5
+        },
+        {
+          "name": "Dec. Thur Dec Thur Dec. Offer available from litre) x 500ml (€3.75 per litre) Stella Artois deposit +60c",
+          "price": "€7.50",
+          "page": 5
+        },
+        {
+          "name": "litre) Thur Dec Thur Dec. Offer available from 250ml (€9.96 per litre) West Coast Cooler deposit +15c",
+          "price": "€2.99",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Thur Dec. Thur Offer available from Offer 250ml (€9.96 per litre) 75cl West Coast Cooler deposit +15c",
+          "price": "€2.49",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec. Thur Dec Wed Dec. from Offer available from per litre) 75cl Cooler Monastrell Guardianes De La Tierra",
+          "price": "€9.99",
+          "page": 5
+        },
+        {
+          "name": "Dec. Thur Dec Wed Dec. Offer available from 75cl Monastrell Guardianes De La Tierra",
+          "price": "€8.99",
+          "page": 5
+        },
+        {
+          "name": "(€3.96 250ml per litre) Cocktail Can deposit +15c Thur Dec Wed Dec. Offer available from",
+          "price": "€1.49",
+          "page": 5
+        },
+        {
+          "name": "(€3.96 250ml per litre) Cocktail Can deposit +15c Thur Dec Wed Dec. Offer available from",
+          "price": "€0.99",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Wed Dec. Offer available from x 330ml (€3.55 per litre) Corona",
+          "price": "€14.06",
+          "page": 5
+        },
+        {
+          "name": "75cl 75cl Chablis Premier Cru Specially Selected",
+          "price": "€19.99",
+          "page": 6
+        },
+        {
+          "name": "75cl 75cl Chablis Premier Cru Specially Selected",
+          "price": "€15.99",
+          "page": 6
+        },
+        {
+          "name": "75cl 75cl Cru Pouilly-Fumé Specially Selected",
+          "price": "€16.99",
+          "page": 6
+        },
+        {
+          "name": "75cl 75cl 75cl 75cl Pouilly-Fumé Rías Specially Selected",
+          "price": "€13.49",
+          "page": 6
+        },
+        {
+          "name": "75cl 75cl Rías Baixas Albariño Specially Selected",
+          "price": "€11.49",
+          "page": 6
+        },
+        {
+          "name": "75cl 75cl Rías Baixas Albariño Specially Selected",
+          "price": "€9.49",
+          "page": 6
+        },
+        {
+          "name": "75cl 75cl Douro Reserva Animus",
+          "price": "€9.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl Douro Reserva Animus",
+          "price": "€7.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl French Rosé LE V 75cl 75cl Douro Reserva",
+          "price": "€9.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl French Rosé LE V 75cl 75cl Douro Reserva",
+          "price": "€7.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl Grand Cru Saint-Emilion 75cl 75cl Premium Red",
+          "price": "€14.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl Grand Cru Saint-Emilion 75cl 75cl Premium Red",
+          "price": "€9.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl du-Pape Châteauneuf- Specially Selected 75cl 75cl",
+          "price": "€18.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl du-Pape Châteauneuf- Specially Selected 75cl 75cl",
+          "price": "€12.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl Premium Red Stellenbosch Original Series",
+          "price": "€8.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl Premium Red Stellenbosch Original Series",
+          "price": "€7.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl DOCG Amarone Valpolicella Specially Selected 75cl 75cl",
+          "price": "€18.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl DOCG Amarone Valpolicella Specially Selected 75cl 75cl",
+          "price": "€14.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl Sancerre Blanc 75cl 75cl du-Pape Châteauneuf-",
+          "price": "€25.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl Sancerre Blanc 75cl 75cl du-Pape Châteauneuf-",
+          "price": "€15.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl Barolo 75cl 75cl French Rosé LE V",
+          "price": "€19.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl Barolo 75cl 75cl French Rosé LE V",
+          "price": "€14.99",
+          "page": 7
+        },
+        {
+          "name": "Thur Dec. 75cl 75cl Tue Dec Offer Offer available available DOC 75cl 75cl Spumante DOC Prosecco",
+          "price": "€7.99",
+          "page": 7
+        },
+        {
+          "name": "Thur Dec. 75cl 75cl Tue Dec Valdobbiadene Offer Offer available available DOC 75cl 75cl Spumante DOC Prosecco",
+          "price": "€6.21",
+          "page": 7
+        },
+        {
+          "name": "Dec. 75cl 75cl 75cl 75cl Dec Valdobbiadene DOC available available DOC Spumante Organic Prosecco",
+          "price": "€13.49",
+          "page": 7
+        },
+        {
+          "name": "Dec. 75cl 75cl 75cl 75cl Valdobbiadene DOC DOC Prosecco Spumante Organic Prosecco",
+          "price": "€9.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl 75cl 75cl DOC de Prosecco Organic",
+          "price": "€13.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl 75cl 75cl DOC de Loire Prosecco Crémant Organic Selected Specially",
+          "price": "€12.49",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl de Loire Crémant Selected Specially",
+          "price": "€15.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl de Loire Crémant Selected Specially",
+          "price": "€13.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl Pinot Grigio Italian Selected Specially",
+          "price": "€8.99",
+          "page": 7
+        },
+        {
+          "name": "75cl 75cl Pinot Grigio Italian Selected Specially",
+          "price": "€7.99",
+          "page": 7
+        },
+        {
+          "name": "¤19.96 ¤19.96 per per kg kg Bleu Bleu d’Affinois d’Affinois also also available. available. deep deep taste. taste. Triple Triple Crème Crème Brie Brie and and France, France, with with a a well-balanced well-balanced and and slightly slightly from from the the Pays Pays d’Auge d’Auge region region of of Normandy, Normandy,",
+          "price": "€4.99",
+          "page": 8
+        },
+        {
+          "name": "Irish Vintage Cheddar Month Matured Specially Selected FRANCE 75cl 75cl IN STORE NOW",
+          "price": "€9.56",
+          "page": 8
+        },
+        {
+          "name": "per per kg kg Irish Vintage Cheddar Month Matured Specially Selected FRANCE 75cl 75cl",
+          "price": "€2.39",
+          "page": 8
+        },
+        {
+          "name": "IN STORE DEC ¤33.26/¤24.94/¤25.66 ¤33.26/¤24.94/¤25.66 per per kg kg from from Brie, Brie, Gouda Gouda or or Sheep’s Sheep’s Cheese. Cheese. Exquisite Exquisite truffle truffle selection. selection. Choose Choose Truffle Speciality Cheese",
+          "price": "€4.49",
+          "page": 8
+        },
+        {
+          "name": "IN STORE NOW Sainte Victoire Rosé Chassaux et Fils PAIR WITH...",
+          "price": "€9.99",
+          "page": 8
+        },
+        {
+          "name": "IN STORE DEC ¤20.11 ¤20.11 per per kg kg Chutney Chutney and and flavours flavours of of Crackers. Crackers. Camembert, Camembert, Gortnamona, Gortnamona, Ploughman’s Ploughman’s Cheddar, Cheddar, Cashel Cashel Blue Blue Foil Foil Wrapped, Wrapped, Cooleeney Cooleeney",
+          "price": "€15.99",
+          "page": 9
+        },
+        {
+          "name": "Cheddar Cheddar with with Cranberries Cranberries and and Includes Includes Vintage Vintage Cheddar, Cheddar, Cashel Cashel Irish Cheese Selection Specially Selected 795g 795g",
+          "price": "€23.66",
+          "page": 9
+        },
+        {
+          "name": "IN STORE DEC per per kg kg Cheddar Cheddar with with Cranberries Cranberries and and Tipperary Tipperary Includes Includes Vintage Vintage Cheddar, Cheddar, Cashel Cashel Blue, Blue, Irish Cheese Selection",
+          "price": "€8.99",
+          "page": 9
+        },
+        {
+          "name": "¤14.98 ¤14.98 per per kg kg Chilli Chilli and and Cracked Cracked Black Black Pepper Pepper Cheddar. Cheddar. Includes Includes Month Month Matured Matured Vintage Vintage Red, Red, Irish Cheddar Selection Box Specially Selected",
+          "price": "€5.99",
+          "page": 9
+        },
+        {
+          "name": "or Egypt Marrakesh. West End, Circus Zoo Choose from London Mystery Game A. Interactive",
+          "price": "€16.99",
+          "page": 10
+        },
+        {
+          "name": "or Laugh Out Loud. Games Night, Football Quiz Ups, Movie Mayhem, Family Suitable It, Can You Beat the Grown Gator Mini Choose from Don’t Mention Choose",
+          "price": "€5.99",
+          "page": 10
+        },
+        {
+          "name": "Football Quiz Mayhem, Family Suitable for ages years. the Grown Gator Mini Golf or Picky Kitty. Don’t Mention Choose from Pop! the Piglet, Suitable for players.",
+          "price": "€11.99",
+          "page": 10
+        },
+        {
+          "name": "store World or The Traitors. Phrase, Race Across the Choose from Catch TV Show Card Game",
+          "price": "€7.99",
+          "page": 10
+        },
+        {
+          "name": "of games. Choose from a range Card Game Mattel Dec each",
+          "price": "€6.49",
+          "page": 10
+        },
+        {
+          "name": "of games. Choose from a range Assortment Mattel Games each",
+          "price": "€14.99",
+          "page": 10
+        },
+        {
+          "name": "The The Beat Beat Music Music Spinner. Spinner. You You Can’t Can’t Say Say Bell Bell Music Music or or Play Play To To Dumb Dumb Questions Questions Choose Choose from from Hit Hit The The Choose Choose from from Music Game Fun Party Game family",
+          "price": "€5.99",
+          "page": 11
+        },
+        {
+          "name": "Music Music Spinner. Spinner. You You Can’t Can’t Say Say “Umm” “Umm” or or That’s That’s Totally Totally You. You. or or Play Play To To Dumb Dumb Questions Questions to to Ask Ask Your Your Friends, Friends, from from Hit Hit The The Choose Choose from from Herd Herd Mentality, Mentality, Fun Party Game family fun.",
+          "price": "€14.99",
+          "page": 11
+        },
+        {
+          "name": "Mouse Mouse or or Headset. Headset. Keyboard, Keyboard, Wired Wired Gaming Gaming Multimedia Multimedia Gaming Gaming Choose Choose from from Wired Wired Gaming Accessory",
+          "price": "€12.99",
+          "page": 12
+        },
+        {
+          "name": "or Patterned designs. Wireless Charger in Pink in various Case, AirPods Case or Foldable Choose from iPhone Magnetic Tech Essential Choose from",
+          "price": "€8.99",
+          "page": 12
+        },
+        {
+          "name": "designs. Charger in Pink in various colours. Case or Foldable Phone Stand or Suction Cup iPhone Magnetic Cable, Dual USB Wall Charger, Choose from USB-C, Lightning or",
+          "price": "€4.99",
+          "page": 12
+        },
+        {
+          "name": "Gold, Reindeer or Unicorn designs. Suction Cup Microphone in Silver, Gold, Rose Wall Charger, microphones in Pink or Black or or Choose from Mini Speaker with C. Karaoke Microphone",
+          "price": "€9.99",
+          "page": 12
+        },
+        {
+          "name": "Headphones Premium Over-Ear",
+          "price": "€19.99",
+          "page": 12
+        },
+        {
+          "name": "In In store store Sun Sun Dec. Dec. spray spray carnations. carnations. of of red red and and white white arrangement arrangement A A cheerful cheerful",
+          "price": "€4.99",
+          "page": 13
+        },
+        {
+          "name": "In In store store Sun Sun Dec. Dec. leafy leafy selection. selection. this this festive festive atmosphere atmosphere with with and and welcoming welcoming",
+          "price": "€9.99",
+          "page": 13
+        },
+        {
+          "name": "Planter Merry Christmas in bloom. Christmas each each",
+          "price": "€14.99",
+          "page": 13
+        },
+        {
+          "name": "Kalanchoe Gift Christmas plant plant Indoor Indoor each",
+          "price": "€4.99",
+          "page": 13
+        },
+        {
+          "name": "or Sudoku. Wordsearches from Crossword, puzzles. Choose Over pages of",
+          "price": "€4.99",
+          "page": 13
+        },
+        {
+          "name": "Mini Games Console. Console, Star Smash or Pet, Rocket Games Games Console, Digital Games Console, Pocket",
+          "price": "€2.99",
+          "page": 13
+        },
+        {
+          "name": "Dare or Animals. Pink Pink or or Blue. Blue. Challenge, Adults’ Truth or Mini Mini Plush Plush Toys. Toys. Choose from Wobble Tower, Machine Includes Wooden Blocks. LED Surprise Wooden Wobble Tower Game",
+          "price": "€5.99",
+          "page": 13
+        },
+        {
+          "name": "Choose from various designs. Whack-A-Mole Thur Dec In store",
+          "price": "€14.99",
+          "page": 13
+        },
+        {
+          "name": "Dare or Choose Choose from from Pink Pink or or Blue. Blue. Challenge, Includes Includes Mini Mini Plush Plush Toys. Toys. Choose from Grabber Machine Includes LED Surprise Wooden",
+          "price": "€24.99",
+          "page": 13
+        },
+        {
+          "name": "Bouclé Bouclé Tan Tan or or Corduroy. Corduroy. from from Bouclé Bouclé Brown, Brown, for for washing. washing. Choose Choose and and removable removable cover cover Features Features memory memory foam foam",
+          "price": "€39.99",
+          "page": 14
+        },
+        {
+          "name": "x x 115cm 115cm (approx.). (approx.). Grey, Grey, Tan Tan or or Red. Red. Dark Dark Grey, Grey, Light Light Choose Choose from from Machine Machine washable. washable.",
+          "price": "€9.99",
+          "page": 14
+        },
+        {
+          "name": "Extra Extra large large x x x x 24cm 24cm (approx.). (approx.). Large Large x x x x 24cm 24cm (approx.). (approx.). Medium Medium x x x x 23cm 23cm (approx.). (approx.). or or Faux Faux Suede. Suede. Small Small x x x x 21cm 21cm (approx.). (approx.). Choose Choose from from Corduroy, Corduroy, Velvet Velvet Plush, Plush, Bouclé Bouclé",
+          "price": "€14.99",
+          "page": 14
+        },
+        {
+          "name": "small small Extra Extra large large x x x x 24cm 24cm (approx.). (approx.). Large Large x x x x 24cm 24cm (approx.). (approx.). Medium Medium x x x x 23cm 23cm (approx.). (approx.). or or Faux Faux Suede. Suede. Small Small x x x x 21cm 21cm (approx.). (approx.).",
+          "price": "€16.99",
+          "page": 14
+        },
+        {
+          "name": "medium medium small small Extra Extra large large x x x x 24cm 24cm (approx.). (approx.). Large Large x x x x 24cm 24cm (approx.). (approx.). Medium Medium x x x x 23cm 23cm (approx.). (approx.).",
+          "price": "€24.99",
+          "page": 14
+        },
+        {
+          "name": "large large medium medium small small Extra Extra large large x x x x 24cm 24cm (approx.). (approx.). Large Large x x x x 24cm 24cm (approx.). (approx.).",
+          "price": "€29.99",
+          "page": 14
+        },
+        {
+          "name": "x x 53.5cm (approx.). Choose from Brown or Grey. and anti-slip base. storage compartments Features foldable design,",
+          "price": "€19.99",
+          "page": 15
+        },
+        {
+          "name": "Grey or Cream. x 20cm (approx.). Machine washable. Choose from Pet Cave Bed Sun Dec In store",
+          "price": "€12.99",
+          "page": 15
+        },
+        {
+          "name": "from Red, Beige, Brown or Grey. Machine washable. Choose Features anti-slip base. Pet Self-Warming Mat each",
+          "price": "€4.99",
+          "page": 15
+        },
+        {
+          "name": "(€11.99 (€11.99 per per kg) kg) Pack Medium Dog Pedigree Dentastix x x 85g 85g (€5.88 (€5.88 per per kg) kg)",
+          "price": "€10.79",
+          "page": 15
+        },
+        {
+          "name": "(€5.88 (€5.88 per per kg) kg) Selection in Jelly Looks Favourites Felix As Good As It each",
+          "price": "€19.99",
+          "page": 15
+        },
+        {
+          "name": "(€14.25 (€14.25 per per kg) kg) Bakers Sizzlers 900g 900g (€11.99 (€11.99 per per kg) kg) Pack Medium Dog",
+          "price": "€4.49",
+          "page": 15
+        },
+        {
+          "name": "Knuckle Bone Irish Rover Roast each",
+          "price": "€1.99",
+          "page": 15
+        },
+        {
+          "name": "(€2.50 (€2.50 per per kg) kg) or or Salmon. Salmon. Choose Choose from from Turkey Turkey Dry Dog Food Irish Rover Super",
+          "price": "€7.49",
+          "page": 15
+        },
+        {
+          "name": "(€11.33 (€11.33 per per kg) kg) Choose Choose from from flavours. flavours. Superfoods For Dogs Irish Rover 3kg 3kg",
+          "price": "€16.99",
+          "page": 15
+        },
+        {
+          "name": "Green in sizes XS-L. Choose from Beige or lining. Easy fastenings. Reversible design with soft Machine washable.",
+          "price": "€6.99",
+          "page": 16
+        },
+        {
+          "name": "Grey or Plum in sizes S-L. Choose from Beige, Machine washable. Dog Coat Fleece Warmer",
+          "price": "€4.99",
+          "page": 16
+        },
+        {
+          "name": "or or Snowman/Tree Snowman/Tree in in sizes sizes XS-L. XS-L. Elf/Pudding, Elf/Pudding, Gingerbread/Santa Gingerbread/Santa Reversible Reversible design. design. Choose Choose from from Festive Pet Coat idays.",
+          "price": "€5.99",
+          "page": 16
+        },
+        {
+          "name": "Oval or Triangle. Choose from C-Shape, Lightweight. Board with Ball Cat Scratching",
+          "price": "€4.99",
+          "page": 17
+        },
+        {
+          "name": "Owl, Fox or Capybara. Choose from Penguin, Squishie Dog Toy Sun In",
+          "price": "€4.99",
+          "page": 17
+        },
+        {
+          "name": "Penguin or Seal. Choose from Bear, Includes Squeaker. Animal Toy Honking",
+          "price": "€4.99",
+          "page": 17
+        },
+        {
+          "name": "Monkey or Sloth. Choose from Giraffe, Features durable rope core. Soft Rope Toy",
+          "price": "€3.99",
+          "page": 17
+        },
+        {
+          "name": "(€19.96/€24.95 (€19.96/€24.95 per per litre) litre) 250ml/200ml 250ml/200ml Shampoo Shampoo or or Cologne. Cologne. Vegan. Vegan. Choose Choose from from Long-lasting Long-lasting fragrance. fragrance.",
+          "price": "€4.99",
+          "page": 17
+        },
+        {
+          "name": "or Reindeer. Penguin, Sloth Choose from Bear, Includes Squeakers. Jumbo Dog Toy",
+          "price": "€5.99",
+          "page": 19
+        },
+        {
+          "name": "Body or Ring Rope. Choose from Rope Includes Squeaker. Dog Toy B. The Grinch",
+          "price": "€4.99",
+          "page": 19
+        },
+        {
+          "name": "White/Grey or Pheasant. from Chicken in Black or Features squeaker. Choose C. Poultry Dog Toy each",
+          "price": "€4.99",
+          "page": 19
+        },
+        {
+          "name": "from Reindeer or Santa. and Licking Mat. Choose Includes Plush Toy, Ball, Rope D. Dog Christmas Box each",
+          "price": "€5.99",
+          "page": 19
+        },
+        {
+          "name": "Assorted Balls. outdoor play. Includes Suitable for indoor and E. Mixed Ball Set each",
+          "price": "€5.99",
+          "page": 19
+        },
+        {
+          "name": "Brick or Hide N’ Slide. Choose from Dog Worker, F. Treat Puzzle Toy each Assorted Balls.",
+          "price": "€9.99",
+          "page": 19
+        },
+        {
+          "name": "100g/120g (€34.90/€29.08 per kg) Choose from Bella’s Bistro or Langham’s. Pet Charcuterie Board each",
+          "price": "€3.49",
+          "page": 19
+        },
+        {
+          "name": "Green in sizes S-L. Choose from Red or Collar and Bandana. Includes Bow Tie, Pet Accessories",
+          "price": "€3.99",
+          "page": 19
+        },
+        {
+          "name": "Bone Bone or or Reindeer. Reindeer. Choose Choose from from Santa, Santa, Tough Dog Toy Sun In store",
+          "price": "€4.99",
+          "page": 19
         }
       ],
       "tags": [
@@ -2735,6 +3478,619 @@
           "name": "x 26g (€12.76 per kg) Monster Claws Hot Spicy",
           "price": "€1.99",
           "page": 20
+        }
+      ],
+      "tags": [
+        "2026",
+        "Q4",
+        "aldi"
+      ],
+      "archive": "2026-Q4"
+    },
+    {
+      "file": "ALDI IE  - ALDI IE Thurs 17 Dec _ Sun 20 Dec.pdf",
+      "path": "aldi/ALDI IE  - ALDI IE Thurs 17 Dec _ Sun 20 Dec.pdf",
+      "pageCount": 16,
+      "items": [
+        {
+          "name": "500g (98c per kg) Irish Brussels Sprouts In store Thur Dec",
+          "price": "€1.69",
+          "page": 1
+        },
+        {
+          "name": "500g (98c per kg) Irish Brussels Sprouts In store Thur Dec",
+          "price": "€0.49",
+          "page": 1
+        },
+        {
+          "name": "IRISH TURKEY FRESH",
+          "price": "€8.99",
+          "page": 1
+        },
+        {
+          "name": "1kg Irish Carrots GROWN IRELAND each",
+          "price": "€1.45",
+          "page": 2
+        },
+        {
+          "name": "1kg Irish Carrots GROWN IRELAND IN",
+          "price": "€0.49",
+          "page": 2
+        },
+        {
+          "name": "1kg Potatoes Irish Rooster GROWN IRELAND",
+          "price": "€1.99",
+          "page": 2
+        },
+        {
+          "name": "1kg Potatoes Irish Rooster GROWN IRELAND IN",
+          "price": "€0.49",
+          "page": 2
+        },
+        {
+          "name": "500g (98c per kg) Brussels Sprouts Irish GROWN IRELAND IN GROWN IRELAND guaranteed.",
+          "price": "€1.69",
+          "page": 2
+        },
+        {
+          "name": "500g (98c per kg) Brussels Sprouts Irish GROWN IRELAND IN GROWN IRELAND IN guaranteed.",
+          "price": "€0.49",
+          "page": 2
+        },
+        {
+          "name": "500g (98c per kg) Irish Parsnips GROWN IRELAND IN GROWN IRELAND 1kg Potatoes",
+          "price": "€1.69",
+          "page": 2
+        },
+        {
+          "name": "500g (98c per kg) Irish Parsnips GROWN IRELAND IN GROWN IRELAND IN",
+          "price": "€0.49",
+          "page": 2
+        },
+        {
+          "name": "kg) 1kg Brown Onions GROWN IRELAND IN 500g (98c per kg) Brussels Sprouts",
+          "price": "€0.99",
+          "page": 2
+        },
+        {
+          "name": "1kg Brown Onions GROWN IRELAND IN",
+          "price": "€0.49",
+          "page": 2
+        },
+        {
+          "name": "each Loose Lemon",
+          "price": "€0.29",
+          "page": 2
+        },
+        {
+          "name": "per kg) 1.1-1.5kg (€12.99 per kg) Topside Joint Angus Roast Beef Specially Selected kg) 2kg (€4.50 per kg)",
+          "price": "€14.99",
+          "page": 3
+        },
+        {
+          "name": "1.1-1.5kg (€12.99 per kg) Angus Roast Beef Specially Selected",
+          "price": "€12.99",
+          "page": 3
+        },
+        {
+          "name": "kg) 2kg (€4.50 per kg) Side Large Irish Ham Fillet",
+          "price": "€9.99",
+          "page": 3
+        },
+        {
+          "name": "2kg (€4.50 per kg) Large Irish Ham Fillet",
+          "price": "€8.99",
+          "page": 3
+        },
+        {
+          "name": "464g (€15.06 per kg) Dressed Salmon Side Smoked Fillet",
+          "price": "€7.99",
+          "page": 3
+        },
+        {
+          "name": "464g (€15.06 per kg) Dressed Salmon Side",
+          "price": "€6.99",
+          "page": 3
+        },
+        {
+          "name": "kg) 1.2-1.7kg (€11.99 per kg) Cut Irish Angus Topside Joint Day Matured Specially Selected 464g (€15.06 per kg)",
+          "price": "€13.99",
+          "page": 3
+        },
+        {
+          "name": "1.2-1.7kg (€11.99 per kg) Irish Angus Topside Joint Specially Selected",
+          "price": "€11.99",
+          "page": 3
+        },
+        {
+          "name": "1-1.3kg (€11.99 per kg) Housekeepers Cut Irish Angus Day Matured Specially Selected 1kg",
+          "price": "€12.99",
+          "page": 3
+        },
+        {
+          "name": "1-1.3kg (€11.99 per kg) Housekeepers Cut Irish Angus Day Matured Specially Selected",
+          "price": "€11.99",
+          "page": 3
+        },
+        {
+          "name": "1kg or Unsmoked. Choose from Smoked Small Irish Ham Fillet",
+          "price": "€5.79",
+          "page": 3
+        },
+        {
+          "name": "1kg or Unsmoked. Choose from Smoked Small Irish Ham Fillet",
+          "price": "€4.59",
+          "page": 3
+        },
+        {
+          "name": "260g (€2.12 per kg) 200g (€9.95 Mini Puddings or Unsmoked. Specially Selected Choose Medallions Dry Cured",
+          "price": "€1.29",
+          "page": 4
+        },
+        {
+          "name": "¤2.59 260g (€2.12 per kg) 200g (€9.95 Mini Puddings or Unsmoked. Specially Selected Choose from Medallions",
+          "price": "€0.55",
+          "page": 4
+        },
+        {
+          "name": "¤2.49 per kg) 454g (€3.19 per kg) Irish Sausages from Smoked Hand-Tied Specially Selected",
+          "price": "€1.45",
+          "page": 4
+        },
+        {
+          "name": "¤2.59 ¤2.49 (€2.12 per kg) 200g (€9.95 per kg) 454g (€3.19 Puddings or Unsmoked. Irish Sausages Selected Choose from Smoked Hand-Tied Medallions Specially",
+          "price": "€1.99",
+          "page": 4
+        },
+        {
+          "name": "180g (€13.83 per kg) King Prawn Cocktail Specially Selected SAVERS CHRISTMAS",
+          "price": "€3.19",
+          "page": 4
+        },
+        {
+          "name": "180g (€13.83 per kg) King Prawn Cocktail Specially Selected SAVERS CHRISTMAS",
+          "price": "€2.49",
+          "page": 4
+        },
+        {
+          "name": "200g (€9.95 per kg) Cream Cheese Philadelphia 180g (€13.83 per kg) King Prawn Cocktail",
+          "price": "€2.75",
+          "page": 4
+        },
+        {
+          "name": "200g (€9.95 per kg) Cream Cheese Philadelphia 180g (€13.83 per kg) King Prawn Cocktail",
+          "price": "€1.99",
+          "page": 4
+        },
+        {
+          "name": "650ml (€2.29 per litre) Viennese Vanilla Gianni’s 200g (€9.95 per kg) Cream Cheese",
+          "price": "€1.99",
+          "page": 4
+        },
+        {
+          "name": "650ml (€2.29 per litre) Viennese Vanilla Gianni’s 200g (€9.95 per kg) Cream Cheese",
+          "price": "€1.49",
+          "page": 4
+        },
+        {
+          "name": "450g (€5.09 per kg) or Garlic Tomato. Choose from Garlic Sauce Grown Mussels Irish Rope",
+          "price": "€2.49",
+          "page": 4
+        },
+        {
+          "name": "450g (€5.09 per kg) or Garlic Tomato. Choose from Garlic Sauce Grown Mussels Irish Rope",
+          "price": "€2.29",
+          "page": 4
+        },
+        {
+          "name": "600g (€2.48 per kg) Lorettas Brown Bread Specially Selected 450g (€5.09 per kg) or Garlic Tomato.",
+          "price": "€1.79",
+          "page": 4
+        },
+        {
+          "name": "600g (€2.48 per kg) Lorettas Brown Bread Specially Selected 450g (€5.09 per kg) or Garlic Tomato.",
+          "price": "€1.49",
+          "page": 4
+        },
+        {
+          "name": "each Wrapping Foil Everyday Essentials 240g (€10.38 per kg) chocolate flavour.",
+          "price": "€1.19",
+          "page": 4
+        },
+        {
+          "name": "each Wrapping Foil Everyday Essentials 240g (€10.38 per kg) chocolate flavour.",
+          "price": "€0.99",
+          "page": 4
+        },
+        {
+          "name": "240g (€10.38 per kg) chocolate flavour. Belgian milk Frozen Cookies Specially Selected",
+          "price": "€2.99",
+          "page": 4
+        },
+        {
+          "name": "240g (€10.38 per kg) chocolate flavour. Belgian milk Frozen Cookies Specially Selected",
+          "price": "€2.49",
+          "page": 4
+        },
+        {
+          "name": "300g (€16.63 per kg) Smoked Salmon Slices Skellig Bay",
+          "price": "€5.99",
+          "page": 4
+        },
+        {
+          "name": "300g (€16.63 per kg) Smoked Salmon Slices Skellig Bay",
+          "price": "€4.99",
+          "page": 4
+        },
+        {
+          "name": "Dec. Thur Dec Thur Dec. Offer available from 75cl Picpoul de Pinet",
+          "price": "€9.99",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Thur Dec. Offer available from 75cl Picpoul de Pinet",
+          "price": "€8.99",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Thur Dec. Offer available from 75cl Pinot Grigio/Merlot McGuigan",
+          "price": "€9.99",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Thur Dec. Offer available from 75cl Pinot Grigio/Merlot McGuigan",
+          "price": "€7.99",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Thur Dec. Thur Offer available from Offer x 330ml (€4.04 per litre) Corona Thur Dec Thur Dec.",
+          "price": "€16.00",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Thur Dec. Offer available from x 500ml (€3.39 per litre) Coors deposit +€1.50",
+          "price": "€16.96",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Thur Dec. Offer available from x 500ml (€3.39 per litre) Heineken deposit +€1.50",
+          "price": "€16.96",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Wed Dec. Thur Offer available from Offer litres (€1.00 per litre) Coca-Cola Regular Coke deposit +75c",
+          "price": "€3.99",
+          "page": 5
+        },
+        {
+          "name": "for for Thur Dec Wed Dec. Thur Offer available from Offer litres (€1.00 per litre) litres Coca-Cola Regular Coke",
+          "price": "€6.00",
+          "page": 5
+        },
+        {
+          "name": "Dec Wed Dec. Thur Dec Wed Dec. Thur available from Offer available from Offer litres (€1.00 per litre) litres (83c per litre) Coca-Cola Regular Coke Zero Diet deposit +75c deposit +75c",
+          "price": "€3.25",
+          "page": 5
+        },
+        {
+          "name": "for for Dec Wed Dec. Thur Dec Wed Dec. Thur available from Offer available from Offer (€1.00 per litre) litres (83c per litre) litres Regular Coke Zero Diet",
+          "price": "€5.00",
+          "page": 5
+        },
+        {
+          "name": "Dec Wed Dec. Thur Dec Wed Dec. Thur available from Offer available from Offer litres (83c per litre) litres (83c per litre) Zero Diet Coke Vive deposit +75c deposit +75c",
+          "price": "€3.25",
+          "page": 5
+        },
+        {
+          "name": "for Dec Wed Dec. Thur Dec Wed Dec. Thur available from Offer available from Offer (83c per litre) litres (83c per litre) litres Zero Diet Coke Vive",
+          "price": "€5.00",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Wed Dec. Thur Dec- Wed Dec. Offer available from Offer available from litres (83c per litre) litres (30c per litre) Coke Vive Cola/Diet Cola deposit +75c deposit +25c",
+          "price": "€0.99",
+          "page": 5
+        },
+        {
+          "name": "Dec Wed Dec. Thur Dec- Wed Dec. available from Offer available from (83c per litre) litres (30c per litre) Vive Cola/Diet Cola deposit +25c",
+          "price": "€0.59",
+          "page": 5
+        },
+        {
+          "name": "Dec Wed Dec. Thur Dec Wed Dec. Thur available from Offer available from Offer 330ml (84c per litre) x 330ml (84c per litre) Lemon Lime/Orange Vive Cola/Cola Zero deposit deposit Vive",
+          "price": "€7.99",
+          "page": 5
+        },
+        {
+          "name": "Wed Dec. Thur Dec Wed Dec. Thur Dec from Offer available from Offer available (84c per litre) x 330ml (84c per litre) litres (30c Lime/Orange Vive Cola/Cola Zero Zero/Rock deposit Vive Sparkling",
+          "price": "€4.99",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Wed Dec. Thur Offer available from Offer x 330ml (84c per litre) Lemon Lime/Orange Vive deposit +€2.70",
+          "price": "€7.99",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Wed Dec. Thur Dec Offer available from Offer available x 330ml (84c per litre) x 330ml Lemon Lime/Orange Vive Cola/Cola deposit +€2.70 deposit +€2.70",
+          "price": "€4.99",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Wed Dec. Thur Dec Thur Dec. Offer available from Offer available from x 330ml (84c per litre) litres (30c per litre) Vive Cola/Cola Zero Zero/Rock Shandy Zero deposit Vive Sparkling Orange",
+          "price": "€0.99",
+          "page": 5
+        },
+        {
+          "name": "Dec Wed Dec. Thur Dec Thur Dec. Thur available from Offer available from Offer (84c per litre) litres (30c per litre) Tonic Cola/Cola Zero Zero/Rock Shandy Zero Tonic Vive Sparkling Orange Choose",
+          "price": "€0.59",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Thur Dec. Thur Dec Thur Dec. Offer available from Offer available from litres (30c per litre) Tonic Water. litre Zero/Rock Shandy Zero Tonic Water or Low Cal Sparkling Orange Choose from Soda Water,",
+          "price": "€0.49",
+          "page": 5
+        },
+        {
+          "name": "Dec Thur Dec. Thur Dec Thur Dec. available from Offer available from (30c per litre) Tonic Water. litre Shandy Zero Tonic Water or Low Cal Sparkling Orange Choose from Soda Water,",
+          "price": "€0.39",
+          "page": 5
+        },
+        {
+          "name": "100g (€39.90 per kg) Whisky Orange. Christmas Cure or Choose from smoked salmon.",
+          "price": "€3.99",
+          "page": 6
+        },
+        {
+          "name": "crab claws. 100g (€59.90 per kg) Ready-to-eat plump and juicy Irish Fresh Irish Crab Claws 100g (€39.90 per kg) Whisky Orange.",
+          "price": "€5.99",
+          "page": 6
+        },
+        {
+          "name": "(€35.64 per kg) sweet. 140g Deliciously Irish crab. Hand-prepared",
+          "price": "€4.99",
+          "page": 6
+        },
+        {
+          "name": "IN STORE DEC 240g (€24.96 per kg) seafood ramekin. An indulgent Seafood Ramekin",
+          "price": "€5.99",
+          "page": 6
+        },
+        {
+          "name": "IN STORE DEC 108g (€36.94 per kg) Smoked Salmon Blinis Ready-to-Eat",
+          "price": "€3.99",
+          "page": 6
+        },
+        {
+          "name": "IN STORE DEC 170g (€47.00 per kg) Choose from Garlic Butter or Sriracha Butter. Sweet and tender scallops. Fresh Scallops",
+          "price": "€7.99",
+          "page": 6
+        },
+        {
+          "name": "IN STORE DEC 600g (¤6.65 per kg) Dijon mustard. wholegrain and Parsnips with honey,",
+          "price": "€3.99",
+          "page": 7
+        },
+        {
+          "name": "IN STORE DEC 450g (€8.87 per kg) and a crumb sprinkle. Parmigiano Reggiano cheese mature Cheddar cheese,",
+          "price": "€3.99",
+          "page": 7
+        },
+        {
+          "name": "each Winter Cabbage",
+          "price": "€1.39",
+          "page": 7
+        },
+        {
+          "name": "IN STORE DEC 800g (€6.24 per kg) Roast Potatoes Goose Fat DEC kg)",
+          "price": "€4.99",
+          "page": 7
+        },
+        {
+          "name": "IN STORE DEC 450g (€8.87 per kg) a crumb sprinkle. Reggiano cheese and cheese, Parmigiano",
+          "price": "€3.99",
+          "page": 7
+        },
+        {
+          "name": "500g (¤6.98 per kg) redcurrant jelly and spices. apple, dried sweetened cranberries, Sliced Red Cabbage cooked with Bramley Red Cabbage",
+          "price": "€3.49",
+          "page": 7
+        },
+        {
+          "name": "4-4.99kg (€12.50-€10.02 per kg) with a distinctive depth and buttery richness. flavour, this turkey delivers succulent, tender access to open-air runs. Slow grown for maturity to roam the fields in Co. Monaghan with",
+          "price": "€49.99",
+          "page": 8
+        },
+        {
+          "name": "2.02kg (€11.38 per kg) event. Choose from Unsmoked or Smoked. for the perfect centrepiece for your festive crackling. It can be hand-scored which will A premium cut of ham which features delicious",
+          "price": "€22.99",
+          "page": 9
+        },
+        {
+          "name": "2kg (¤10.00 per kg) and tenderness. simply amazing succulence slow cooked for hours for Premium cut silverside ham,",
+          "price": "€19.99",
+          "page": 9
+        },
+        {
+          "name": "2.5kg (¤8.00 per kg) Choose from Unsmoked or Applewood Smoked. Irish Dry Cured Horseshoe Ham Specially Selected",
+          "price": "€19.99",
+          "page": 9
+        },
+        {
+          "name": "2.125kg (¤10.82 per kg) Irish black butter. award-winning silverside ham with A premium cut of",
+          "price": "€22.99",
+          "page": 9
+        },
+        {
+          "name": "2.5kg (¤10.80 per kg) COOKED and full-flavoured mustard. SLOW- aromatic cloves, sweet honey rubbed in a unique blend of ham which is scored and hand-",
+          "price": "€26.99",
+          "page": 9
+        },
+        {
+          "name": "1kg flavoured with port and orange. A premium topside ham deliciously Irish Sweet Cured Port Orange Topside Specially Selected",
+          "price": "€12.99",
+          "page": 9
+        },
+        {
+          "name": "sage and onion stuffing. 1kg rolled Irish lamb leg with a Cook-in-the-bag boned and Irish Boned Rolled Lamb Leg Specially Selected",
+          "price": "€19.99",
+          "page": 10
+        },
+        {
+          "name": "IN STORE DEC 450g (€22.20 per kg) black pepper. With sea salt and cracked Butterflied Lamb Leg Fillet",
+          "price": "€9.99",
+          "page": 10
+        },
+        {
+          "name": "IN STORE DEC eating experience. 1kg joint that delivers a world-class A mouthwatering Wagyu beef roasting The Ultimate Irish Wagyu Beef Joint",
+          "price": "€39.99",
+          "page": 10
+        },
+        {
+          "name": "IN STORE DEC 650g/625g (€15.37/€15.98 per kg) Choose from Plain or Citrus, Garlic Herb. Specially Selected Fresh Salmon Side 2.2kg (¤4.54 per kg)",
+          "price": "€9.99",
+          "page": 10
+        },
+        {
+          "name": "1.2-1.8kg the bone for the best flavour. tender joint of beef, cooked on day matured, exceptionally Irish Angus Rib Roast on the Bone",
+          "price": "€23.99",
+          "page": 10
+        },
+        {
+          "name": "2.2kg (¤4.54 per kg) perfect for any occasion. Succulent whole Irish duck Whole Silverhill Irish Duck Specially Selected",
+          "price": "€9.99",
+          "page": 10
+        },
+        {
+          "name": "800g (€9.99 per kg) Christmas Pudding Irish Vintage Specially Selected",
+          "price": "€7.99",
+          "page": 11
+        },
+        {
+          "name": "IN STORE DEC 470g (€21.26 per kg) and a biscuit-studded Belgian milk chocolate a rich salted caramel sauce, Belgian blonde A luxurious gold, glittered Belgian chocolate",
+          "price": "€9.99",
+          "page": 11
+        },
+        {
+          "name": "IN STORE DEC 900g (€16.66 per kg) or Clementine Madagascan Vanilla. Choose from Belgian Chocolate Billionaire’s Specially Selected Centrepiece Cheesecake",
+          "price": "€14.99",
+          "page": 11
+        },
+        {
+          "name": "340g (€11.74 per kg) Salted Caramel or Belgian Chocolate. Choose from Belgian Chocolate Perfect Christmas Fudge Cake IN STORE DEC",
+          "price": "€3.99",
+          "page": 11
+        },
+        {
+          "name": "IN STORE DEC snowflake design. 900g (€9.99 per kg) Vanilla cheesecake with a chocolate-dusted Perfect Christmas Snowflake",
+          "price": "€8.99",
+          "page": 11
+        },
+        {
+          "name": "IN STORE DEC 900g (€16.66 per kg) Cotta with a heritage raspberry pouring sauce. Raspberry, Prosecco and Madagascan vanilla Specially Selected Panna Cotta",
+          "price": "€14.99",
+          "page": 11
+        },
+        {
+          "name": "IN STORE DEC 650g/900g (€7.68/€5.54 per kg) or Belgian Chocolate Billionaire’s. Strawberry Amontillado Sherry Choose from Raspberry,",
+          "price": "€4.99",
+          "page": 11
+        },
+        {
+          "name": "Spider-Man in sizes Stitch in sizes or Choose from Frozen in sizes Features textile lining. Children’s Thermo Boots",
+          "price": "€14.99",
+          "page": 12
+        },
+        {
+          "name": "DIARY and Grey in sizes Choose from Brown in sizes Features faux fur lining. Children’s Winter Boots",
+          "price": "€12.99",
+          "page": 12
+        },
+        {
+          "name": "Pink in sizes sizes or Green or Choose from Blue in Waterproof Boots Children’s",
+          "price": "€12.99",
+          "page": 12
+        },
+        {
+          "name": "x x 3cm (approx.). Black or Grey. Choose from Shoe Boot Tray",
+          "price": "€2.99",
+          "page": 13
+        },
+        {
+          "name": "Dark Brown or Grey in sizes Real lambs fur lining. Choose from Adults’ Lambskin Boots each x x 3cm (approx.).",
+          "price": "€19.99",
+          "page": 13
+        },
+        {
+          "name": "or Navy in sizes or Choose from Black in sizes Adults’ Neoprene Boots Thur In",
+          "price": "€29.99",
+          "page": 13
+        },
+        {
+          "name": "Black in sizes or Choose from Taupe or Choose Adults’ Lined Boots Adults’",
+          "price": "€19.99",
+          "page": 13
+        },
+        {
+          "name": "Clear front and rear recording. Enhanced night vision. Built-in display. Dash Cam gear.",
+          "price": "€24.99",
+          "page": 14
+        },
+        {
+          "name": "Choose from Black, Red, Blue or Grey. backing and heel pad. Brush/wipe clean. Set of mats. Features slip-resistant Universal Car Mats",
+          "price": "€6.99",
+          "page": 14
+        },
+        {
+          "name": "or Grey/Green. x x 21cm (approx.). washable cover. Choose from Black, Black/Grey Easy to install and remove. Features removable Children’s Booster Seat",
+          "price": "€11.99",
+          "page": 14
+        },
+        {
+          "name": "Motorcycle Cover. in sizes M-XL or SUV or Choose from Car Cover Includes Storage Bag. Water and heat-resistant.",
+          "price": "€14.99",
+          "page": 15
+        },
+        {
+          "name": "Suitable for most vehicles. Easy to use and set up. Windscreen Cover Heated Car Seat Cushion/",
+          "price": "€9.99",
+          "page": 15
+        },
+        {
+          "name": "Reusable and compact. Dehumidifier Reusable Car Thur In",
+          "price": "€4.99",
+          "page": 15
+        },
+        {
+          "name": "Squeegee. Pad and 3-in-1 Scraper glove or 2-in-1 Anti Fog Demister Choose from Ice Scraper with Car Ice Scraper Assortment",
+          "price": "€3.49",
+          "page": 15
+        },
+        {
+          "name": "12V Power Outlet Cord. other inflatables. Includes Suitable for cars, bikes and Portable Tyre Inflator each",
+          "price": "€12.99",
+          "page": 15
+        },
+        {
+          "name": "IN STORE DEC IN STORE with Christmas charm. the spotlight cheerful bouquet is bursting accents is colour and texture, this seasonal A dazzling display of festive bold",
+          "price": "€19.99",
+          "page": 16
+        },
+        {
+          "name": "DEC IN STORE DEC IN STORE charm. the spotlight this Christmas. an elegant is bursting accents is designed to steal beautifully texture, this seasonal textures and copper warmth of display of festive bold chrysanthemum blooms, captures",
+          "price": "€39.99",
+          "page": 16
+        },
+        {
+          "name": "IN STORE DEC IN STORE Christmas. an elegant gift bag. in our elegant to steal beautifully presented in foliage, and copper warmth of Christmas, santini and blooms, captures the magic and red carnations,",
+          "price": "€29.99",
+          "page": 16
+        },
+        {
+          "name": "DEC IN STORE DEC bag. in our elegant hat box. presented in foliage, beautifully presented Christmas, santini and woodland-inspired magic and red carnations, burgundy",
+          "price": "€29.99",
+          "page": 16
         }
       ],
       "tags": [
@@ -5517,6 +6873,759 @@
       "archive": "2026-Q4"
     },
     {
+      "file": "ALDI IE  - ALDI IE Thurs 3 Dec _ Sun 6 Dec.pdf",
+      "path": "aldi/ALDI IE  - ALDI IE Thurs 3 Dec _ Sun 6 Dec.pdf",
+      "pageCount": 20,
+      "items": [
+        {
+          "name": "each Aldiamo Loose Apple In store Thur Dec",
+          "price": "€0.49",
+          "page": 1
+        },
+        {
+          "name": "each Aldiamo Loose Apple In store Thur Dec",
+          "price": "€0.29",
+          "page": 1
+        },
+        {
+          "name": "from Christmas Gifts,",
+          "price": "€6.99",
+          "page": 1
+        },
+        {
+          "name": "1kg Avocado Baby Potatoes 750g (92c per kg)",
+          "price": "€1.49",
+          "page": 2
+        },
+        {
+          "name": "1kg Baby Potatoes",
+          "price": "€0.99",
+          "page": 2
+        },
+        {
+          "name": "each Aldiamo Loose Apple",
+          "price": "€0.49",
+          "page": 2
+        },
+        {
+          "name": "each Aldiamo Loose Apple",
+          "price": "€0.29",
+          "page": 2
+        },
+        {
+          "name": "500g (€3.98 per kg) Red Grapes kg) each",
+          "price": "€2.89",
+          "page": 2
+        },
+        {
+          "name": "500g (€3.98 per kg) Red Grapes",
+          "price": "€1.99",
+          "page": 2
+        },
+        {
+          "name": "750g (92c per kg) Apple Red Onions",
+          "price": "€0.99",
+          "page": 2
+        },
+        {
+          "name": "750g (92c per kg) Red Onions",
+          "price": "€0.69",
+          "page": 2
+        },
+        {
+          "name": "kg) each Turnip GROWN IRELAND guaranteed fruit and",
+          "price": "€1.05",
+          "page": 2
+        },
+        {
+          "name": "each Turnip GROWN IRELAND IN guaranteed fruit and veg",
+          "price": "€0.69",
+          "page": 2
+        },
+        {
+          "name": "each Ready-to-Eat Avocado each",
+          "price": "€0.99",
+          "page": 2
+        },
+        {
+          "name": "each Ready-to-Eat Avocado",
+          "price": "€0.79",
+          "page": 2
+        },
+        {
+          "name": "200g (€4.95 per kg) Tenderstem Broccoli Specially Selected SAVERS CHRISTMAS",
+          "price": "€1.49",
+          "page": 2
+        },
+        {
+          "name": "200g (€4.95 per kg) Tenderstem Broccoli Specially Selected SAVERS CHRISTMAS",
+          "price": "€0.99",
+          "page": 2
+        },
+        {
+          "name": "kg) 500g (€7.98 per kg) Pork Rib Rack Fry Irish Sweet BBQ Irish Angus kg) (€13.17/€14.80 per kg)",
+          "price": "€4.79",
+          "page": 3
+        },
+        {
+          "name": "500g (€7.98 per kg) Pork Rib Rack Irish Sweet BBQ Angus",
+          "price": "€3.99",
+          "page": 3
+        },
+        {
+          "name": "kg) (€13.17/€14.80 per kg) or Plain. 227g/202g Choose from Garlic Peppercorn Sirloin Single Pack Steak",
+          "price": "€3.89",
+          "page": 3
+        },
+        {
+          "name": "(€13.17/€14.80 per kg) or Plain. 227g/202g Choose from Garlic Peppercorn Sirloin Single Pack Steak",
+          "price": "€2.99",
+          "page": 3
+        },
+        {
+          "name": "kg) 230g (€17.35 per kg) Salmon Fillets Fresh Skinless per kg) 523g (€5.72 per kg) Pork Loin Chops",
+          "price": "€4.99",
+          "page": 3
+        },
+        {
+          "name": "230g (€17.35 per kg) Salmon Fillets Fresh Skinless",
+          "price": "€3.99",
+          "page": 3
+        },
+        {
+          "name": "400g (€6.23 per kg) Thigh Fillets Irish Chicken",
+          "price": "€3.29",
+          "page": 3
+        },
+        {
+          "name": "400g (€6.23 per kg) Thigh Fillets Irish Chicken",
+          "price": "€2.49",
+          "page": 3
+        },
+        {
+          "name": "per kg) 523g (€5.72 per kg) Pork Loin Chops Garlic Peppercorn Irish Premium Pack Steak",
+          "price": "€3.49",
+          "page": 3
+        },
+        {
+          "name": "523g (€5.72 per kg) Pork Loin Chops Peppercorn Irish Premium",
+          "price": "€2.99",
+          "page": 3
+        },
+        {
+          "name": "(€11.15/€12.63 per kg) 340g/300g Meatballs/Stir Fry Specially Selected Irish Angus 400g (€6.23 per kg)",
+          "price": "€4.29",
+          "page": 3
+        },
+        {
+          "name": "(€11.15/€12.63 per kg) 340g/300g Meatballs/Stir Fry Specially Selected Irish Angus",
+          "price": "€3.79",
+          "page": 3
+        },
+        {
+          "name": "280g 280g (€12.46 (€12.46 per per kg) kg) or or Rosemary, Rosemary, Garlic Garlic Honey. Honey. Truffle, Truffle, Caramelised Caramelised Red Red Onion Onion Choose Choose from from Acacia Acacia Honey Honey Topped Baking Camembert",
+          "price": "€3.99",
+          "page": 4
+        },
+        {
+          "name": "280g 280g (€12.46 (€12.46 per per kg) kg) or or Rosemary, Rosemary, Garlic Garlic Honey. Honey. Truffle, Truffle, Caramelised Caramelised Red Red Onion Onion Choose Choose from from Acacia Acacia Honey Honey Topped Baking Camembert",
+          "price": "€3.49",
+          "page": 4
+        },
+        {
+          "name": "per kg) 200g (€12.45 per kg) Cider Vinegar. Leicester or Red Leicester Chilli Onion Wensleydale Cassis, Bombay Red Mature Choose from Pineapple Cheddar, Crisps Speciality Cheese",
+          "price": "€2.99",
+          "page": 4
+        },
+        {
+          "name": "200g (€12.45 per kg) Vinegar. Leicester or Red Leicester Chilli Chutney. Wensleydale Cassis, Bombay Red Choose from Pineapple Cheddar, Speciality Cheese",
+          "price": "€2.49",
+          "page": 4
+        },
+        {
+          "name": "kg) kg) 150g (€6.60 per kg) Garlic Garlic Honey. Honey. or Sea Salt Cider Vinegar. Red Red Onion Onion Cheddar Onion Acacia Acacia Honey Honey Choose from Mature Camembert Handcooked Crisps",
+          "price": "€1.49",
+          "page": 4
+        },
+        {
+          "name": "150g (€6.60 per kg) Honey. Honey. or Sea Salt Cider Vinegar. Red Red Onion Onion Cheddar Onion Honey Honey Choose from Mature Camembert Handcooked Crisps",
+          "price": "€0.99",
+          "page": 4
+        },
+        {
+          "name": "(€4.64/€3.25 per kg) 2.8-4kg Small Whole Turkey Oakhurst the savings.",
+          "price": "€15.99",
+          "page": 4
+        },
+        {
+          "name": "(€4.64/€3.25 per kg) 2.8-4kg Small Whole Turkey Oakhurst savings.",
+          "price": "€12.99",
+          "page": 4
+        },
+        {
+          "name": "(€4.00/€2.96 per kg) 4-5.4kg Medium Whole Turkey Oakhurst (€4.64/€3.25",
+          "price": "€19.99",
+          "page": 4
+        },
+        {
+          "name": "(€4.00/€2.96 per kg) 4-5.4kg Medium Whole Turkey Oakhurst (€4.64/€3.25 per",
+          "price": "€15.99",
+          "page": 4
+        },
+        {
+          "name": "(€4.07/€3.05 per kg) 5.4-7.2kg Large Whole Turkey Oakhurst (€4.00/€2.96 per kg)",
+          "price": "€26.99",
+          "page": 4
+        },
+        {
+          "name": "(€4.07/€3.05 per kg) 5.4-7.2kg Large Whole Turkey Oakhurst per kg)",
+          "price": "€21.99",
+          "page": 4
+        },
+        {
+          "name": "Thur Dec Wed Dec. Offer available from x 500ml (€3.50 per litre) Heineken deposit +€1.50",
+          "price": "€17.50",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Wed Dec. Offer available from x 500ml (€3.60 per litre) Coors deposit +€1.50",
+          "price": "€18.00",
+          "page": 5
+        },
+        {
+          "name": "Dec. Thur Dec Thur Dec. Offer available from litre) x 500ml (€3.75 per litre) Stella Artois deposit +60c",
+          "price": "€7.50",
+          "page": 5
+        },
+        {
+          "name": "litre) Thur Dec Thur Dec. Offer available from 250ml (€9.96 per litre) West Coast Cooler deposit +15c",
+          "price": "€2.99",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Thur Dec. Thur Offer available from Offer 250ml (€9.96 per litre) 75cl West Coast Cooler deposit +15c",
+          "price": "€2.49",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec. Thur Dec Wed Dec. from Offer available from per litre) 75cl Cooler Monastrell Guardianes De La Tierra",
+          "price": "€9.99",
+          "page": 5
+        },
+        {
+          "name": "Dec. Thur Dec Wed Dec. Offer available from 75cl Monastrell Guardianes De La Tierra",
+          "price": "€8.99",
+          "page": 5
+        },
+        {
+          "name": "(€3.96 250ml per litre) Cocktail Can deposit +15c Thur Dec Wed Dec. Offer available from",
+          "price": "€1.49",
+          "page": 5
+        },
+        {
+          "name": "(€3.96 250ml per litre) Cocktail Can deposit +15c Thur Dec Wed Dec. Offer available from",
+          "price": "€0.99",
+          "page": 5
+        },
+        {
+          "name": "Thur Dec Wed Dec. Offer available from x 330ml (€3.55 per litre) Corona",
+          "price": "€14.06",
+          "page": 5
+        },
+        {
+          "name": "Fox or Elephant. Highland Cow, Monkey, Choose from Dinosaur, Soft Plush each",
+          "price": "€5.99",
+          "page": 6
+        },
+        {
+          "name": "warranty details may at at aldi.ie or Koala. Deer, Turtle, Whale, Rabbit visit aldi.ie toggles. Choose from Elephant, fabrics, ribbons and wooden",
+          "price": "€5.99",
+          "page": 6
+        },
+        {
+          "name": "Unicorn, Panda or Fox. padding. Choose from Double layer with Snuggle Pod",
+          "price": "€19.99",
+          "page": 6
+        },
+        {
+          "name": "Thing or Mog the Forgetful Cat. One Snowy Night, Mog's Bad Choose from Winter Story, Baby Board Book Thur",
+          "price": "€2.99",
+          "page": 7
+        },
+        {
+          "name": "Suitable for ages years. Choose from a range of designs. Micro Vehicle Set each Digger or Unicorn.",
+          "price": "€8.99",
+          "page": 7
+        },
+        {
+          "name": "Suitable for ages years. Jungle, Ocean, Vehicles or Magical. surprises. Choose from Farm, pop-up elements. pop-up Interactive board book featuring",
+          "price": "€2.49",
+          "page": 7
+        },
+        {
+          "name": "Donkey, Owl or Robin. Elf, Christmas Fairy, Penguin, board books. Choose from Interactive touch-and-feel That’s Not My... Book",
+          "price": "€3.99",
+          "page": 7
+        },
+        {
+          "name": "or Winnie the Pooh. Empowering, Lilo Stitch Princess, Disney Animal, Magical Disney Choose from Spidey,",
+          "price": "€3.99",
+          "page": 7
+        },
+        {
+          "name": "Digger or Unicorn. Book in Dinosaur, Baby Animals, Princess or Unicorns or Squishy Sound Choose from Carry-Along Book in Pets, Carry-Along/Squishy Sound Book",
+          "price": "€4.99",
+          "page": 7
+        },
+        {
+          "name": "Pokémon Labyrinth suitable for ages years. suitable for ages years or Minecraft Labyrinth Choose from Junior PAW Patrol or Junior Bluey Fun family game for players. Labyrinth Game",
+          "price": "€14.99",
+          "page": 7
+        },
+        {
+          "name": "Turquoise, Orange/Black or Blue/Pink. of flexible track. Choose from Red/Blue, Create custom racetracks with up to metres Maker F. Flexible Racetrack Set F",
+          "price": "€7.99",
+          "page": 8
+        },
+        {
+          "name": "Straw. Choose and Mounting Accessories. Includes Reusable Includes Steel-Tip Darts chilled drink Rotating spider wire. Freeze, add C. Dartboard Set D. Chill Factor",
+          "price": "€19.99",
+          "page": 8
+        },
+        {
+          "name": "Suitable for ages years. Highland Cow, Unicorn or Giraffe. Pump. Choose from Dinosaur, soft plush cover. Includes Hand Inflatable animal hopper with",
+          "price": "€16.99",
+          "page": 8
+        },
+        {
+          "name": "Science or Human Model. Animal Science, 12-in-1 Choose from Super Volcano, Science Set A. Unbelievable",
+          "price": "€6.99",
+          "page": 8
+        },
+        {
+          "name": "Blue, Purple or Yellow. Straw. Choose from Pink, Mounting Accessories. Includes Reusable Spoon/ Steel-Tip Darts chilled drink and squeeze. spider wire. Freeze, add your favourite",
+          "price": "€7.99",
+          "page": 8
+        },
+        {
+          "name": "Choose from Isla or Ava. E. Baby Doll each each Blue, Purple or",
+          "price": "€19.99",
+          "page": 8
+        },
+        {
+          "name": "Red/Yellow. Rainbow or from Blue, Green, plastic grip. Choose design. Comfortable",
+          "price": "€4.99",
+          "page": 9
+        },
+        {
+          "name": "over sounds and reactions. Interactive wearable pet. Features Little Live Pets NeeDees each to collect.",
+          "price": "€7.99",
+          "page": 9
+        },
+        {
+          "name": "Disney or Minecraft. Mini Figure. Choose from randomly selected die-cast over metal. Includes a Compact size. Made with",
+          "price": "€1.99",
+          "page": 9
+        },
+        {
+          "name": "Red or Black. Choose from Blue, Includes Stylus. and portable. button. Lightweight",
+          "price": "€4.99",
+          "page": 9
+        },
+        {
+          "name": "to collect. different heroes Surprise Egg Goo Jit Zu Mystery",
+          "price": "€7.99",
+          "page": 9
+        },
+        {
+          "name": "Suitable for ages years. from Dino or Shark designs. Hot Wheels® Car. Choose Includes scale Launcher",
+          "price": "€7.99",
+          "page": 9
+        },
+        {
+          "name": "Gloss, Clear or Cloud. Features Choose from Crunchy, Gui Gui Slime each Disney or Minecraft.",
+          "price": "€7.99",
+          "page": 9
+        },
+        {
+          "name": "or Glow-in-the-Dark. Choose from Red, Yellow Marble Run Set Thur In store",
+          "price": "€12.99",
+          "page": 9
+        },
+        {
+          "name": "LEGO Brick Box",
+          "price": "€19.99",
+          "page": 9
+        },
+        {
+          "name": "from Key and or Puffy Art. Set includes Choose from Sponge B. Creative Art Set each",
+          "price": "€3.99",
+          "page": 10
+        },
+        {
+          "name": "ages or years. Activity Cards. Choose from Learning Box, Answer Key and Self-checking design. Set includes A. Logic Key Game",
+          "price": "€3.99",
+          "page": 10
+        },
+        {
+          "name": "A Multicoloured or Bright Crystal Kit. Choose from Pink or Blue Paint Pouring, Keyring Kit cheerful",
+          "price": "€4.99",
+          "page": 10
+        },
+        {
+          "name": "or Pets. Dinosaurs, Unicorns Choose from Rainbow Felt Tips. Sketchpad, Pens and",
+          "price": "€5.99",
+          "page": 10
+        },
+        {
+          "name": "a range of designs. Book. Choose from 10-Page Colouring Paint Pots and Includes Brushes,",
+          "price": "€3.99",
+          "page": 10
+        },
+        {
+          "name": "Choose from a range of designs. Blocks in Bloom each A",
+          "price": "€3.99",
+          "page": 10
+        },
+        {
+          "name": "Activity Tins. Winter or Unicorn Snowy, Dinosaur, Choose from C. Activity Tin",
+          "price": "€6.99",
+          "page": 10
+        },
+        {
+          "name": "Choose from different sets. pack. Erasable ink. Character Pens",
+          "price": "€2.99",
+          "page": 11
+        },
+        {
+          "name": "in Frozen or Palm Pals designs. Choose from different crafts Display Crafts",
+          "price": "€3.99",
+          "page": 11
+        },
+        {
+          "name": "Shark, Crocodile or Mouse. Choose from Dinosaur, Biting Animals Game each Wheels® or Barbie.",
+          "price": "€4.99",
+          "page": 11
+        },
+        {
+          "name": "Suitable for ages years. pack. Light and ultra quiet. Foam Ball Set Thur Dec In store",
+          "price": "€6.99",
+          "page": 11
+        },
+        {
+          "name": "Wheels® or Barbie. Hello Kitty, Sonic, Hot Choose from Bluey, Pages and Pencils. Includes Colouring",
+          "price": "€1.49",
+          "page": 11
+        },
+        {
+          "name": "year warranty*. in Red or Cupcake in Black. in Black, Stars in Blue, Rudolph Choose from Belgian Waffle Overheat protection.",
+          "price": "€9.99",
+          "page": 12
+        },
+        {
+          "name": "Dishwasher safe. from Black, (approx.). Oven safe up to 230°C. cup and Medium x x 6.1cm Trays feet. Large x x 7cm (approx.) pack. Stainless steel. Includes",
+          "price": "€9.99",
+          "page": 12
+        },
+        {
+          "name": "Cream or Green. capacity (approx.). Choose from Black, Safe-lock lid. Detachable bowl. cup carafe. Cool-touch exterior. Non-slip feet. Mini Food Chopper",
+          "price": "€11.99",
+          "page": 12
+        },
+        {
+          "name": "x x 21.5cm (approx.). Silver, Black or Beige. Leak-proof. Choose from Vacuum-insulated. litre capacity (approx.).",
+          "price": "€11.99",
+          "page": 12
+        },
+        {
+          "name": "x x 15.4cm (approx.). Black. Choose from Black or Beige. Rudolph Beaters and Dough Hooks. Waffle Includes Stainless Steel function. Easy eject button.",
+          "price": "€12.99",
+          "page": 12
+        },
+        {
+          "name": "x 20.8cm (approx.). Choose from Black or Beige. and Hanging Loop. Stirring Cup (approx.) Includes 600ml capacity",
+          "price": "€12.99",
+          "page": 12
+        },
+        {
+          "name": "Glass Lid (approx.). Includes 4mm Tempered to 220°C. Dishwasher Safe. induction. Heat resistant up Suitable for all hobs including",
+          "price": "€24.99",
+          "page": 12
+        },
+        {
+          "name": "24cm (approx.). hobs, including induction. Suitable for all kinds of Ceramic, non-stick coating. Titanium pan with lid.",
+          "price": "€19.99",
+          "page": 12
+        },
+        {
+          "name": "designs. of designs. Reusable Ice Cube up to 230°C. Choose from a range Straws, Dishwasher safe. Heat resistant Mix Air Fryer Accessory each",
+          "price": "€2.99",
+          "page": 13
+        },
+        {
+          "name": "(approx.) (approx.) or range of designs. designs Choose from a Candy Cane, Cocktail Accessory Premium Wine/",
+          "price": "€2.99",
+          "page": 13
+        },
+        {
+          "name": "or Round 160cm (approx.). (approx.), x 220cm (approx.) Pink or Red in sizes x 170cm Choose from Green, Cream, Jacquard Tablecloth",
+          "price": "€4.99",
+          "page": 13
+        },
+        {
+          "name": "or x 213cm (approx.). (approx.). Rectangle x 152cm (approx.) (approx.) in Round 177cm (approx.) or x 170cm Gingerbread or Tree designs Cream, Choose from Red, Candy Cane,",
+          "price": "€2.99",
+          "page": 13
+        },
+        {
+          "name": "Large Round Tin. Large Rectangular Tin or Choose from Small Tins, Coffee Time/Tea Tin each",
+          "price": "€3.99",
+          "page": 13
+        },
+        {
+          "name": "Trays in a range of designs. of or Straw Topper or Reusable Ice Cube Tins, Choose from Reusable Straws, Festive Hydration Mix each",
+          "price": "€2.99",
+          "page": 13
+        },
+        {
+          "name": "Choose from Black or Beige. protection. 360° rotating base. Automatic switch-off and overheating Detachable 2-in-1 attachment. functions. Double-walled housing.",
+          "price": "€17.99",
+          "page": 13
+        },
+        {
+          "name": "Grey in sizes Navy in sizes M-XXL. Brown in sizes Choose from Choose from Black or Grey in sizes or Turtleneck 40°C machine washable. Choose from Sand in Polo Collar, Stretch cuffs and hem. Foam Slippers machine washable. Zip Fleece Top C. Adults’ Memory",
+          "price": "€12.99",
+          "page": 14
+        },
+        {
+          "name": "M-XXL. Navy in sizes Black or Grey in sizes Choose from designs. Choose from 40°C machine Crew Neck or Turtleneck Stretch cuffs and Available in Polo Collar, Zip Fleece Top",
+          "price": "€19.99",
+          "page": 14
+        },
+        {
+          "name": "or Cream or Burgundy. in sizes Choose from Black, Dark Grey or piece set. One size. Dark Green, Scarf Set from Brown, E. Hat, Gloves",
+          "price": "€9.99",
+          "page": 14
+        },
+        {
+          "name": "sizes M-XXL. Brown in sizes or from Black or Grey in sizes or Black in sizes machine washable. Choose from Sand or Navy, Dark Grey or cuffs and hem. Foam Slippers Beige, Dark Green, Top C. Adults’ Memory Choose from Brown,",
+          "price": "€4.99",
+          "page": 14
+        },
+        {
+          "name": "in sizes or Cream or Burgundy. in sizes or Black in sizes Choose from Black, from Sand or Navy, Dark Grey or piece set. One Slippers Beige, Dark Green, Scarf Set Adults’ Memory Choose from Brown, E. Hat, Gloves",
+          "price": "€2.99",
+          "page": 14
+        },
+        {
+          "name": "in sizes Leopard Print, Blue or Cream Print washable. Choose from Grey, fit bottoms. 30°C machine Choose Regular-fit top with relaxed- Lycra.",
+          "price": "€9.99",
+          "page": 15
+        },
+        {
+          "name": "Belt width 3cm (approx.). Brown in sizes S-XL. Choose from Black or holes for width adjustment. Metal buckle. prong",
+          "price": "€8.99",
+          "page": 15
+        },
+        {
+          "name": "in sizes or Cream Print in sizes S-L. Choose from from Grey, Navy or All-Over Soft machine Choose from Black, relaxed- Lycra. Extra-slim fit.",
+          "price": "€4.99",
+          "page": 15
+        },
+        {
+          "name": "M-XXL. All-Over Print in sizes or Black/Blue/Grey/ Black/Blue, Black/Grey washable. Choose from",
+          "price": "€8.99",
+          "page": 15
+        },
+        {
+          "name": "M-XXL. or Grey/Blue in sizes Choose from Navy/Beige machine washable. cotton. 40°C",
+          "price": "€12.99",
+          "page": 15
+        },
+        {
+          "name": "sizes or a range of designs in pack. Choose from Adults’ Socks",
+          "price": "€4.99",
+          "page": 15
+        },
+        {
+          "name": "Leopard Print in sizes collar. Choose from Sand or Heavy-stitched padded Faux fur lining/insock. Adults’ Platform Clogs",
+          "price": "€14.99",
+          "page": 15
+        },
+        {
+          "name": "in ages years. Unicorn or Monster designs Velcro. Choose from Lion, Children’s Felt Slippers each",
+          "price": "€4.99",
+          "page": 15
+        },
+        {
+          "name": "Black or Navy in sizes M-XL. in sizes or Men’s in Choose from Ladies’ in Beige All-Over Soft plush fleece lining. Black, Fleece Jacket",
+          "price": "€14.99",
+          "page": 15
+        },
+        {
+          "name": "or Champagne. Choose from Rose Gold Oval and Round Brushes. Concentration Nozzle and Curling Attachments,",
+          "price": "€59.99",
+          "page": 16
+        },
+        {
+          "name": "Choose from Gold or Silver. operation with LED display. steel blade. Battery or mains attachments. Stainless Beard with LED Trimmer display.",
+          "price": "€14.99",
+          "page": 16
+        },
+        {
+          "name": "In store every day. (€4.23 per litre) or Extra Strong Hold. Hold, Strong Hold Choose from Normal",
+          "price": "€1.69",
+          "page": 16
+        },
+        {
+          "name": "Square in Beige or Grey, Rectangular or Heart after minutes. Overheating protection. single charge. adjustable heat settings. Auto Cordless heating. Up to hours of warmth Heated Pillow",
+          "price": "€24.99",
+          "page": 17
+        },
+        {
+          "name": "Choose from Black or White. Decorative Basket 50ml/30ml (€219.80/€366.33 per litre) or Day Cream.",
+          "price": "€4.99",
+          "page": 17
+        },
+        {
+          "name": "(€79.90 per litre) Devotion or Silken Reed scents. Choose from Floral Love, Ladies’ Eau de Parfum each",
+          "price": "€7.99",
+          "page": 17
+        },
+        {
+          "name": "(€219.80/€366.33 per litre) or Day Cream. Choose from Serum Caviar Gold each",
+          "price": "€10.99",
+          "page": 17
+        },
+        {
+          "name": "or Pink. litre capacity (approx.). overheating protection. Choose from Black, Provides warmth for up to hours. Integrated Electric Hot Water Bottle",
+          "price": "€16.99",
+          "page": 17
+        },
+        {
+          "name": "Champagne or Black. from Pink, Blue, Green, individually. Choose design. Use together or On/off button. Pocket-sized",
+          "price": "€7.99",
+          "page": 17
+        },
+        {
+          "name": "Organiser or Tissue Holder. Seat Headrest Hooks, Sun Visor Handbag Holder, Set of Car fit. Easy to install. Choose from storage pockets. Universal",
+          "price": "€4.99",
+          "page": 17
+        },
+        {
+          "name": "Choose from Off White, Green or Grey. One size. 30°C machine washable. Adults’ Hooded Blanket",
+          "price": "€12.99",
+          "page": 17
+        },
+        {
+          "name": "or Mountain designs. Choose from Beige or Pink Flowers, Purple dividers, stickers and a detachable ruler. Features monthly and weekly layouts, tabbed Weekly/Monthly Planner",
+          "price": "€4.99",
+          "page": 18
+        },
+        {
+          "name": "Cuties or Christmas. from Lovelies, Foodies, Paperback. Choose pages. Colouring Book",
+          "price": "€1.49",
+          "page": 18
+        },
+        {
+          "name": "of designs. Choose from a range when hot liquid is added. appears in bright colours Heat-activated design",
+          "price": "€3.49",
+          "page": 18
+        },
+        {
+          "name": "range of books. Choose from a Mindfulness Book Mini",
+          "price": "€2.49",
+          "page": 18
+        },
+        {
+          "name": "Stripes Oceanarium, Animalium or Planetarium. tabbed Choose from Fungarium, Dinosaurium, Large Nature Gifting Book each of designs.",
+          "price": "€5.99",
+          "page": 18
+        },
+        {
+          "name": "Organisation or Home designs. tools. Choose from Affirmation, stickers, dividers and practical Features guided planning pages, Journal/Planner",
+          "price": "€3.99",
+          "page": 18
+        },
+        {
+          "name": "Sun Dec In store",
+          "price": "€6.00",
+          "page": 18
+        },
+        {
+          "name": "each Fairtrade Poinsettia Specially Selected Irish Grown",
+          "price": "€9.99",
+          "page": 19
+        },
+        {
+          "name": "Plant Basket Christmas Thur Dec In store",
+          "price": "€12.99",
+          "page": 19
+        },
+        {
+          "name": "Window Box/Planter Festive each GROWN IRELAND IN Christmas each",
+          "price": "€11.99",
+          "page": 19
+        },
+        {
+          "name": "SEE Christmas Cactus your perfect Decorations Our scent",
+          "price": "€6.99",
+          "page": 19
+        },
+        {
+          "name": "GROWN IRELAND IN Fairtrade Poinsettia Irish Grown Specially Selected in bloom.",
+          "price": "€9.99",
+          "page": 19
+        },
+        {
+          "name": "All Butter Mince Pies A. Specially Selected Photography shows serving suggestion. D",
+          "price": "€3.49",
+          "page": 20
+        },
+        {
+          "name": "for Offer available until Thur Dec. per pack (58.2c each). All Butter Mince Pies A. Specially Selected",
+          "price": "€6.00",
+          "page": 20
+        },
+        {
+          "name": "Thur Dec. pack each). pack (24.8c each) Mince Deep Filled Mince Pies B. Perfect Christmas C. suggestion.",
+          "price": "€1.49",
+          "page": 20
+        },
+        {
+          "name": "pack (74.8c each) each) Mince Pies Mince Pies Frangipane/Ballycastle Christmas C. Specially Selected F",
+          "price": "€2.99",
+          "page": 20
+        },
+        {
+          "name": "pack (¤1.75 each) The Ultimate Mince Pies D. Specially Selected for Offer available until Thur Dec.",
+          "price": "€3.49",
+          "page": 20
+        },
+        {
+          "name": "pack (58.2c each) for Pies Almond Tarts Jamaican Rum/ Offer E. Specially Selected All Butter",
+          "price": "€3.49",
+          "page": 20
+        },
+        {
+          "name": "All Butter Mini Mince Pies F. Specially Selected pack (74.8c each) (24.8c each) Mince Pies Filled Mince Pies Frangipane/Ballycastle",
+          "price": "€3.49",
+          "page": 20
+        },
+        {
+          "name": "(58.2c each) for Tarts Rum/ Offer available until Thur Dec. Selected per pack (38.8c each) All Butter Mini Mince Pies",
+          "price": "€6.00",
+          "page": 20
+        }
+      ],
+      "tags": [
+        "2026",
+        "Q4",
+        "aldi"
+      ],
+      "archive": "2026-Q4"
+    },
+    {
       "file": "ALDI IE  - ALDI IE Thurs 5 Nov  _ Sun 8 Nov.pdf",
       "path": "aldi/ALDI IE  - ALDI IE Thurs 5 Nov  _ Sun 8 Nov.pdf",
       "pageCount": 20,
@@ -7103,6 +9212,1259 @@
           "name": "x x 30cm",
           "price": "€44.99",
           "page": 32
+        }
+      ],
+      "tags": [
+        "2026",
+        "Q4",
+        "lidl"
+      ],
+      "archive": "2026-Q4"
+    },
+    {
+      "file": "From-Thu-03-12-to-Wed-09-12-December-00.pdf",
+      "path": "lidl/From-Thu-03-12-to-Wed-09-12-December-00.pdf",
+      "pageCount": 40,
+      "items": [
+        {
+          "name": "1kg 2kg Ham Fillet Unsmoked Irish",
+          "price": "€9.99",
+          "page": 1
+        },
+        {
+          "name": "With Lidl Plus s Per Month 700ml Alc. Vol. Cream am Liqueur Liqueur",
+          "price": "€1.99",
+          "page": 1
+        },
+        {
+          "name": "700ml Alc. Vol. Cream am Liqueur Liqueur Original riginal Irish Irish BAILEYS BAILEYS",
+          "price": "€0.00",
+          "page": 1
+        },
+        {
+          "name": "With With Lidl Lidl Plus Plus 1kg 500g Fillets Breast",
+          "price": "€4.39",
+          "page": 1
+        },
+        {
+          "name": "1kg 500g Fillets Breast Chicken C",
+          "price": "€5.89",
+          "page": 1
+        },
+        {
+          "name": "Join today 1kg 500g Fillets Breast",
+          "price": "€50.00",
+          "page": 1
+        },
+        {
+          "name": "Month grocery vouchers. monthly off and get connection before",
+          "price": "€12.99",
+          "page": 1
+        },
+        {
+          "name": "and get connection before Sign up for a new Grocery Vouchers Get in",
+          "price": "€10.00",
+          "page": 1
+        },
+        {
+          "name": "and get connection before Sign up for a new Grocery Vouchers Get in",
+          "price": "€50.00",
+          "page": 1
+        },
+        {
+          "name": "SAVE Premium Art Set Crelando Crelando piece piece set set CHRISTMAS TOYS",
+          "price": "€4.99",
+          "page": 1
+        },
+        {
+          "name": "Premium Art Set Crelando Crelando piece piece set set CHRISTMAS TOYS",
+          "price": "€10.00",
+          "page": 1
+        },
+        {
+          "name": "Premium Art Set Crelando Crelando piece piece set set CHRISTMAS TOYS",
+          "price": "€0.00",
+          "page": 1
+        },
+        {
+          "name": "With Lidl Plus 1kg piece 300g Loose Gold Kiwi i Irish Mushrooms oms FARRELL'S S",
+          "price": "€0.69",
+          "page": 1
+        },
+        {
+          "name": "300g Loose Gold Kiwi i Irish Mushrooms oms FARRELL'S S SUPER SAVERS SAVERS More to Value.",
+          "price": "€0.00",
+          "page": 1
+        },
+        {
+          "name": "With Lidl Plus 1kg 300g Irish rish Mushrooms Mushrooms FARRELL'S FARRELL'S",
+          "price": "€0.69",
+          "page": 2
+        },
+        {
+          "name": "With Lidl Plus 1kg 300g Irish rish Mushrooms Mushrooms FARRELL'S FARRELL'S",
+          "price": "€0.00",
+          "page": 2
+        },
+        {
+          "name": "With Lidl Plus Piece Piece Irish Irish Turnips Turnips",
+          "price": "€0.69",
+          "page": 2
+        },
+        {
+          "name": "With Lidl Plus Piece Piece Irish Irish Turnips Turnips",
+          "price": "€0.00",
+          "page": 2
+        },
+        {
+          "name": "With With Lidl Lidl Plus Plus Piece Piece Honey Honey Pomelo Pomelo",
+          "price": "€1.29",
+          "page": 3
+        },
+        {
+          "name": "Piece Plus Plus Loose Pears Pomelo Pomelo",
+          "price": "€0.00",
+          "page": 3
+        },
+        {
+          "name": "1kg ONLY ONLY Y 5kg Red Red Irish",
+          "price": "€1.19",
+          "page": 3
+        },
+        {
+          "name": "Piece Loose Pears With Lidl Plus",
+          "price": "€0.35",
+          "page": 3
+        },
+        {
+          "name": "With Lidl Plus",
+          "price": "€0.00",
+          "page": 3
+        },
+        {
+          "name": "ONLY Piper",
+          "price": "€8.59",
+          "page": 3
+        },
+        {
+          "name": "With Lidl Plus 1kg 650g Fat Irish I i h Angus A Lean L Beef B f Steak S k Mince Mi",
+          "price": "€1.99",
+          "page": 4
+        },
+        {
+          "name": "With 1kg 600g Irish Beef B f Steak S k Mince Mi DELUXE",
+          "price": "€0.00",
+          "page": 4
+        },
+        {
+          "name": "With Lidl Plus 1kg 600g Irish Crispy Roast Half Duckling DELUXE",
+          "price": "€1.99",
+          "page": 4
+        },
+        {
+          "name": "Half Duckling",
+          "price": "€0.00",
+          "page": 4
+        },
+        {
+          "name": "With Lidl Plus 1kg 800g Irish Chicken Thigh Fillets Midweek Treat",
+          "price": "€4.99",
+          "page": 5
+        },
+        {
+          "name": "Thigh Fillets Treat",
+          "price": "€0.00",
+          "page": 5
+        },
+        {
+          "name": "With Lidl Plus 1kg 500g Breast Fillets Irish Irish Chicken Chicken",
+          "price": "€4.39",
+          "page": 5
+        },
+        {
+          "name": "With Lidl Plus 1kg 450g Half Salmon Side LIGHTHOUSE LIGHTHOUSE BAY BAY",
+          "price": "€1.99",
+          "page": 5
+        },
+        {
+          "name": "With Lidl 1kg 500g Breast BAY BAY Irish Irish Chicken Chicken",
+          "price": "€0.00",
+          "page": 5
+        },
+        {
+          "name": "With Lidl Plus 1kg 800g Irish Diced Stewing Beef Winter Warmer",
+          "price": "€0.99",
+          "page": 5
+        },
+        {
+          "name": "Plus With 1kg 800g Stewing Beef Irish Warmer Midweek",
+          "price": "€0.00",
+          "page": 5
+        },
+        {
+          "name": "With Lidl Plus 1kg x 12g Pack Pack Tablets T Table ets Family Family",
+          "price": "€1.59",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus 1kg x 12g Pack Pack Tablets T Table ets Family Family",
+          "price": "€0.00",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus With 1kg 1kg 500g Blueberries Pack Pack Frozen T",
+          "price": "€0.28",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1kg 1kg 500g x 12g Blueberries Pack Pack Frozen Tablets T Table ets Family Family",
+          "price": "€0.00",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus 1kg 100g with Parma Ham Antipasti Platter",
+          "price": "€0.39",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1kg 1kg 100g 175g with Parma Ham Pâté Antipasti Platter BIRCHWOOD",
+          "price": "€0.00",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus 1l 250ml Irish Fresh Cream COOLREE E",
+          "price": "€1.05",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus 1l 250ml Irish Fresh Cream COOLREE E",
+          "price": "€0.00",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus 1kg 175g Pâté BIRCHWOOD",
+          "price": "€0.69",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus With Lidl 1kg 1l 175g 250ml Pâté Irish Fresh BIRCHWOOD COOLREE",
+          "price": "€0.00",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus 1l x 330ml Return Deposit Orange/Lemon Crush",
+          "price": "€1.99",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1l 1kg x 330ml 500g Return Deposit Blueberries Orange/Lemon Crush Frozen",
+          "price": "€0.00",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus cheese or with a light aperitif. Food Pairing: Fresh seafood, goat's and a hint of exotic passion fruit. notes of grapefruit, crisp gooseberry",
+          "price": "€1.69",
+          "page": 7
+        },
+        {
+          "name": "cheese or with a light aperitif. Food Pairing: Fresh seafood, goat's and a hint of exotic passion fruit. notes of grapefruit, crisp gooseberry Tasting Notes: Refreshing, tangy",
+          "price": "€0.00",
+          "page": 7
+        },
+        {
+          "name": "Month grocery vouchers. and get monthly off connection before Sign up for a new",
+          "price": "€12.99",
+          "page": 7
+        },
+        {
+          "name": "Join today Plus a chocolate soufﬂ é W Week Steaks, cheese a little chocolate.",
+          "price": "€50.00",
+          "page": 7
+        },
+        {
+          "name": "Available only on Lidl Plus. Per Month",
+          "price": "€12.99",
+          "page": 7
+        },
+        {
+          "name": "Offer ends Price for Life requires an active Available only on Lidl Plus. Per Month",
+          "price": "€10.00",
+          "page": 7
+        },
+        {
+          "name": "Offer ends Price for Life requires an active Lidl Available only on Lidl Plus. Per Month",
+          "price": "€50.00",
+          "page": 7
+        },
+        {
+          "name": "Plus Offer ends Vouchers off Price issued for Life monthly requires (28-day an active expiry). Available only on Lidl Plus. Per Month",
+          "price": "€12.99",
+          "page": 7
+        },
+        {
+          "name": "before up for a new Grocery Vouchers Get in today",
+          "price": "€10.00",
+          "page": 7
+        },
+        {
+          "name": "and get monthly connection before Sign up for a new Grocery Get",
+          "price": "€50.00",
+          "page": 7
+        },
+        {
+          "name": "With Lidl Plus for dessert. boards and a chocolate soufﬂ é Food Pairings: Steaks, cheese sometimes a little chocolate.",
+          "price": "€0.29",
+          "page": 7
+        },
+        {
+          "name": "for dessert. boards and a chocolate soufﬂ é Food Pairings: Steaks, cheese sometimes a little chocolate. spicy notes, a hint of smoke and d",
+          "price": "€0.00",
+          "page": 7
+        },
+        {
+          "name": "With Lidl Plus 1l 400ml Shower Gel Men Expert",
+          "price": "€1.99",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus With Lidl 1l 1l 400ml 75ml Shower Gel Toothpaste Men Expert COLGATE",
+          "price": "€0.00",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus 1l 75ml Toothpaste COLGATE",
+          "price": "€0.99",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus 1l 75ml Toothpaste COLGATE",
+          "price": "€0.00",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus 1kg Unit 140g 1l Azera Americano 2l NESCAFÉ PEPSI",
+          "price": "€2.49",
+          "page": 8
+        },
+        {
+          "name": "MIX 'N' With Lidl Plus 1kg Unit Price: 140g 1l Azera Americano 2l",
+          "price": "€0.00",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus With 1kg 1kg 600g 140g Mayonnaise Azera HELLMANN'S S",
+          "price": "€4.49",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1kg 1kg 600g 140g Mayonnaise Azera Americano HELLMANN'S S NESCAFÉ",
+          "price": "€0.00",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus 1kg Up to 174g-234g Selection Boxes For Gifting",
+          "price": "€0.99",
+          "page": 9
+        },
+        {
+          "name": "174g-234g Selection Boxes For Gifting Great",
+          "price": "€4.99",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Brandy HENNESSY",
+          "price": "€6.99",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Brandy HENNESSY",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Cognac MARTEL",
+          "price": "€9.99",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Cognac MARTEL",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Cream Liqueur ur Original Irish",
+          "price": "€1.99",
+          "page": 10
+        },
+        {
+          "name": "Lidl Plus With Lidl Plus 700ml 700ml Vol. 250ml Cream Liqueur ur Return Original Irish Alc. Vol.",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With 700ml 700ml 250ml Alc. Return Deposit Alc. Vol.",
+          "price": "€0.49",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 700ml 700ml 250ml Alc. Vol. Return Deposit Whiskey Alc. Vol. Crested",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Whiskey Crested",
+          "price": "€2.99",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Whiskey Crested",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With 700ml 1l Alc. Vol. x Vodka ABSOLUT Alc.",
+          "price": "€2.09",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 700ml 1l Alc. Vol. x 500ml Vodka Return ABSOLUT Alc. Vol.",
+          "price": "€0.00",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus With 1l 1l x 500ml x Return Deposit Alc. Vol. Alc.",
+          "price": "€12.94",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1l 1l x 500ml x 440ml Return Deposit Return Alc. Vol. Alc. Vol.",
+          "price": "€0.00",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus 1l x 440ml Return Deposit Alc. Vol.",
+          "price": "€2.39",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus 1l x 440ml Return Deposit Alc. Vol.",
+          "price": "€0.00",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus 1l 1l x 500ml Return Deposit Alc. Vol. Alc.",
+          "price": "€12.62",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1l 1l x 500ml x 500ml Return Deposit Return Alc. Vol. Alc. Vol.",
+          "price": "€0.00",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus 1l 1l x 500ml x Return Deposit Alc. Vol. Alc.",
+          "price": "€19.88",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1l 1l x 500ml x 500ml Return Deposit Return Alc. Vol. Alc. Vol.",
+          "price": "€0.00",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus With 700ml 1l Alc. Vol. x Irish Whiskey JAMESON Alc.",
+          "price": "€2.09",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 700ml 1l Alc. Vol. x 500ml Irish Whiskey Return JAMESON Alc. Vol.",
+          "price": "€0.00",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus 1l x 500ml Return Deposit Alc. Vol.",
+          "price": "€11.99",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus 1l x 500ml Return Deposit Alc. Vol.",
+          "price": "€0.00",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus 1l x 500ml Return Deposit Alc. Vol.",
+          "price": "€5.45",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus 1l x 500ml Return Deposit Alc. Vol.",
+          "price": "€0.00",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus With cheeses. risotto vegetables and fine game mushroom dishes, roasted ed Lamb Grilled meats, duck confit, it, Food",
+          "price": "€11.19",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus cheeses. risotto and aged vegetables and fine game dishes, mushroom mushroom dishes, roasted ed Lamb tagine, rich Grilled meats, duck confit, it, Food Pairing:",
+          "price": "€0.00",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus appetizers. cheese, Thai cuisine and Fresh fish, salads, goat Food Pairing:",
+          "price": "€2.99",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus appetizers. cheese, Thai cuisine and Fresh fish, salads, goat Food Pairing:",
+          "price": "€0.00",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus dishes. cheeses, and mushroom beef, lamb, and pork, hard Grilled red meats such as",
+          "price": "€0.19",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus With Lidl dishes. appetizers. cheeses, and mushroom cheese, Thai beef, lamb, and pork, hard Fresh fish, Grilled red meats such as Food Pairing:",
+          "price": "€0.00",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus With chicken. dishes. chèvre and roast cheeses, Oysters, crudo, sushi, beef, Food Pairing: Grilled",
+          "price": "€11.19",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus chicken. dishes. chèvre and roast cheeses, and mushroom Oysters, crudo, sushi, beef, lamb, and pork, Food Pairing: Grilled red meats",
+          "price": "€0.00",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus risotto and aged cheeses. game dishes, mushroom Lamb tagine, rich stews, Food Pairing:",
+          "price": "€14.99",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus With Lidl risotto and aged cheeses. chocolate. game dishes, mushroom cheeses or Lamb tagine, rich stews, beef, lamb, Food Pairing: Food Pairing:",
+          "price": "€0.00",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus chocolate. cheeses or dark beef, lamb, aged Food Pairing: Grilled",
+          "price": "€2.99",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus chocolate. cheeses or dark beef, lamb, aged Food Pairing: Grilled",
+          "price": "€0.00",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus and seafood Light fish dishes Food Pairing: textured, fresh and dry.",
+          "price": "€0.19",
+          "page": 13
+        },
+        {
+          "name": "With Lidl Plus and seafood Light fish dishes Food Pairing: textured, fresh and dry.",
+          "price": "€0.00",
+          "page": 13
+        },
+        {
+          "name": "With Lidl Plus chicken. cheese, or herb-roasted shrimp, salad, sushi, goat Food Pairing: Grilled",
+          "price": "€2.99",
+          "page": 13
+        },
+        {
+          "name": "With Lidl Plus With chicken. camembert. cheese, or herb-roasted like brie shrimp, salad, sushi, goat semi soft Food Pairing: Grilled roasted",
+          "price": "€0.00",
+          "page": 13
+        },
+        {
+          "name": "With Lidl Plus aperitif. own as a delightful also be enjoyed on its oil-based dishes. Can",
+          "price": "€1.69",
+          "page": 13
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus aperitif. chicken and own as a delightful goat cheese, also be enjoyed on its Food Pairing: oil-based dishes. Can undertones",
+          "price": "€0.00",
+          "page": 13
+        },
+        {
+          "name": "With Lidl Plus sauce. stuffing and cranberry Stands up well to herby Food Pairing:",
+          "price": "€2.19",
+          "page": 13
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus sauce. chicken. stuffing and cranberry cheese, or Stands up well to herby shrimp, salad, Food Pairing: Food Pairing:",
+          "price": "€0.00",
+          "page": 13
+        },
+        {
+          "name": "With Lidl Plus camembert. like brie and semi soft cheeses roasted chicken,",
+          "price": "€0.49",
+          "page": 13
+        },
+        {
+          "name": "With Lidl Plus camembert. like brie and semi soft cheeses roasted chicken,",
+          "price": "€0.00",
+          "page": 13
+        },
+        {
+          "name": "With Lidl Plus With chicken and sushi. and goat cheese, roasted Light Food Pairing: Grilled fish, Food undertones of ﬂ int textured,",
+          "price": "€12.29",
+          "page": 13
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus chicken and sushi. and seafood goat cheese, roasted Light fish dishes Food Pairing: Grilled fish, Food Pairing: undertones of ﬂ int textured, fresh",
+          "price": "€0.00",
+          "page": 13
+        },
+        {
+          "name": "with on our hors hors nutty y a creamy reamy",
+          "price": "€11.99",
+          "page": 14
+        },
+        {
+          "name": "1kg 1kg 300g Cold Smoked Salmon LIGHTHOUSE BAY 1kg",
+          "price": "€5.99",
+          "page": 15
+        },
+        {
+          "name": "Prawn",
+          "price": "€4.99",
+          "page": 15
+        },
+        {
+          "name": "1kg 150g Octopus Carpaccio C i DELUXE XE XE Each",
+          "price": "€3.99",
+          "page": 15
+        },
+        {
+          "name": "Red Shrimp Argentinian ian DELUXE From Thu",
+          "price": "€4.49",
+          "page": 15
+        },
+        {
+          "name": "1kg 1kg 200g Large Scallops DELUXE 1kg Each",
+          "price": "€8.99",
+          "page": 15
+        },
+        {
+          "name": "1kg 240g Lobster Tails DELUXE",
+          "price": "€14.99",
+          "page": 15
+        },
+        {
+          "name": "Red Shrimp Argentinian ian DELUXE From Thu",
+          "price": "€0.00",
+          "page": 15
+        },
+        {
+          "name": "Classic 1000g Air Dried Ham DELUXE",
+          "price": "€22.99",
+          "page": 16
+        },
+        {
+          "name": "1kg 1k 80g Black Angus Bresaola O DELUXE Charcuterie",
+          "price": "€3.09",
+          "page": 16
+        },
+        {
+          "name": "1kg x 120g Salami Gift Box DELUXE Classic",
+          "price": "€6.29",
+          "page": 16
+        },
+        {
+          "name": "1kg 130g Crisp Breads DELUXE 1kg 1k kg k",
+          "price": "€1.99",
+          "page": 16
+        },
+        {
+          "name": "1kg 215g Greek Olives DELUXE DELUXE ⁰⁹",
+          "price": "€2.99",
+          "page": 16
+        },
+        {
+          "name": "1kg 400g Salami DELUXE 1kg",
+          "price": "€4.99",
+          "page": 16
+        },
+        {
+          "name": "1kg 1k kg k 120g 20g Olive Olive O Oil Oil With With Parmesan Parmes Extra Virgin Beef Beef Carpaccio Carpacc",
+          "price": "€3.99",
+          "page": 16
+        },
+        {
+          "name": "1kg 1k kg k 120g 20g Bresaola Olive Olive O Oil Oil With With Parmesan Parmes Extra Virgin Beef Beef Carpaccio Carpacc",
+          "price": "€0.00",
+          "page": 16
+        },
+        {
+          "name": "1kg 1kg Streaky Bacon 4kg Loin Joint with Ham Irish Smoked Eye Unsmoked DELUXE",
+          "price": "€9.99",
+          "page": 17
+        },
+        {
+          "name": "1kg 4kg Ham Fillet Unsmoked Irish Each",
+          "price": "€17.99",
+          "page": 17
+        },
+        {
+          "name": "1kg 2.5kg Cherrywood Smoked Unsmoked Horseshoe Ham Irish Dry Cured Half",
+          "price": "€19.99",
+          "page": 17
+        },
+        {
+          "name": "1kg Topside Ham Fillet Sweet Cured DELUXE DELUXE 2for€¶",
+          "price": "€12.99",
+          "page": 17
+        },
+        {
+          "name": "1kg 1kg 180g 125g Mini Bavarois DELUXE",
+          "price": "€3.99",
+          "page": 18
+        },
+        {
+          "name": "1kg 125g Tiramisù in Glass DELUXE",
+          "price": "€2.79",
+          "page": 18
+        },
+        {
+          "name": "1kg 450g Cheesecake CONFISERIE RIE FIRENZE FIRENZE From Thu",
+          "price": "€4.99",
+          "page": 19
+        },
+        {
+          "name": "1kg 450g Profiteroles MILBONA",
+          "price": "€3.99",
+          "page": 19
+        },
+        {
+          "name": "1kg 180g Gingerbread Cheesecake DELUXE UXE From",
+          "price": "€2.49",
+          "page": 19
+        },
+        {
+          "name": "1kg 1k 75g Coffee Co Layered Dessert DELUXE D Each",
+          "price": "€1.99",
+          "page": 19
+        },
+        {
+          "name": "1kg 450g Cheesecake CONFISERIE RIE FIRENZE FIRENZE From Thu",
+          "price": "€4.00",
+          "page": 19
+        },
+        {
+          "name": "1kg 1k 75g Coffee Co Layered Dessert DELUXE D Each",
+          "price": "€0.00",
+          "page": 19
+        },
+        {
+          "name": "1kg Irish Iced Christmas Fruit Cake DELUXE",
+          "price": "€11.99",
+          "page": 20
+        },
+        {
+          "name": "1kg 435g Festive Yule Log DELUXE",
+          "price": "€5.99",
+          "page": 20
+        },
+        {
+          "name": "1kg 400g Months Matured Pudding Christmas",
+          "price": "€3.49",
+          "page": 21
+        },
+        {
+          "name": "1kg 750g Stollen With Marzipan FAVORINA",
+          "price": "€3.99",
+          "page": 21
+        },
+        {
+          "name": "1kg 350g Stollen Bites Marzipan FAVORINA",
+          "price": "€3.99",
+          "page": 21
+        },
+        {
+          "name": "1kg 400g Top Iced Christmas Bar FAVORINA",
+          "price": "€3.79",
+          "page": 21
+        },
+        {
+          "name": "1kg 800g Months Matured d Pudding Christmas",
+          "price": "€5.49",
+          "page": 21
+        },
+        {
+          "name": "1kg 907g Top Iced Christmas Cake FAVORINA",
+          "price": "€8.49",
+          "page": 21
+        },
+        {
+          "name": "1kg 400g Top Iced Christmas Bar FAVORINA",
+          "price": "€3.00",
+          "page": 21
+        },
+        {
+          "name": "impact on and off the field of play. standout moments that shaped the year, unforgettable evening celebrating the sport forward. Ireland’s leading athletes, rising",
+          "price": "€37.50",
+          "page": 22
+        },
+        {
+          "name": "e.g. 12V connection SAVE SPEED tyres balls. bicycle tyres",
+          "price": "€1.99",
+          "page": 23
+        },
+        {
+          "name": "tyres balls. bicycle tyres motorbike tyres top-ups for car tyres Car Car Cleaning Cl Accessories sufficient for up to",
+          "price": "€5.00",
+          "page": 23
+        },
+        {
+          "name": "tyres balls. bicycle tyres e-scooter motorbike tyres top-ups for car tyres Car Car Cleaning Cl Accessories sufficient for up to",
+          "price": "€0.00",
+          "page": 23
+        },
+        {
+          "name": "tyres to SAVE is bicycles or Cordless",
+          "price": "€4.99",
+          "page": 23
+        },
+        {
+          "name": "is bicycles or Cordless SPEED automatic",
+          "price": "€5.00",
+          "page": 23
+        },
+        {
+          "name": "or SAVE",
+          "price": "€0.00",
+          "page": 23
+        },
+        {
+          "name": "battery SAVE With Lidl Plus",
+          "price": "€19.99",
+          "page": 23
+        },
+        {
+          "name": "With Lidl Plus",
+          "price": "€10.00",
+          "page": 23
+        },
+        {
+          "name": "Ratchet Strap Set ULTIMATE SPEED piece set piece set e-scooter",
+          "price": "€7.99",
+          "page": 23
+        },
+        {
+          "name": "motorbike top-ups for car Car Car Cleaning Cl Accessories sufficient for ULTIMATE ULTIM SPEED One battery leisure items.",
+          "price": "€2.99",
+          "page": 23
+        },
+        {
+          "name": "Car Car Cleaning Cl Accessories ULTIMATE ULTIM SPEED shut-off when the set pressure Adjustable air pressure (0.3–10.3",
+          "price": "€0.00",
+          "page": 23
+        },
+        {
+          "name": "Protector Car Boot Organiser ULTIMATE SPEED Items not included*",
+          "price": "€0.99",
+          "page": 24
+        },
+        {
+          "name": "includes high for comfort. Cushion SPEED EED",
+          "price": "€5.99",
+          "page": 24
+        },
+        {
+          "name": "Car Mat Set ULTIMATE SPEED",
+          "price": "€7.99",
+          "page": 24
+        },
+        {
+          "name": "back Lumbar One Seat Cover Extra Car",
+          "price": "€0.99",
+          "page": 24
+        },
+        {
+          "name": "sizes: M, L, Cover SPEED",
+          "price": "€14.99",
+          "page": 24
+        },
+        {
+          "name": "Helps Pad Fire F Extinguisher ANAF A",
+          "price": "€1.99",
+          "page": 25
+        },
+        {
+          "name": "prevent mould, Assortment pack",
+          "price": "€4.99",
+          "page": 25
+        },
+        {
+          "name": "the vehicle is stays securely in to the Holder Phone not included*",
+          "price": "€6.99",
+          "page": 25
+        },
+        {
+          "name": "LED light Light Cordless Mini PARKSIDE",
+          "price": "€4.99",
+          "page": 25
+        },
+        {
+          "name": "to longer anti-vibration Optimum When using aluminium Brushless with LED",
+          "price": "€39.99",
+          "page": 26
+        },
+        {
+          "name": "and higher thanks PARKSIDE levels",
+          "price": "€34.99",
+          "page": 26
+        },
+        {
+          "name": "SAVE selectable torque levels with LED display. LED light for optimal lighting of the work area. With clockwise and anti-clockwise operation. Adjustable rotation speed/impact rate.",
+          "price": "€89.99",
+          "page": 27
+        },
+        {
+          "name": "selectable torque levels with LED display. LED light for optimal lighting of the work area. With clockwise and anti-clockwise operation. Adjustable rotation speed/impact rate. with Adaptor",
+          "price": "€20.00",
+          "page": 27
+        },
+        {
+          "name": "torque levels with LED display. for optimal lighting of the work area. clockwise and anti-clockwise operation. rotation speed/impact rate. Adaptor",
+          "price": "€0.00",
+          "page": 27
+        },
+        {
+          "name": "Impact Socket Bit Set PARKSIDE PERFORMANCE piece set Per Ratchet Set",
+          "price": "€19.99",
+          "page": 27
+        },
+        {
+          "name": "piece set",
+          "price": "€19.99",
+          "page": 27
+        },
+        {
+          "name": "front and PERFORMANCE clamping PARKSIDE Bar",
+          "price": "€7.99",
+          "page": 27
+        },
+        {
+          "name": "Sleeve Top Men's Long ESMARA RA RA MEN MEN MEN",
+          "price": "€4.99",
+          "page": 28
+        },
+        {
+          "name": "Corduroy A",
+          "price": "€12.99",
+          "page": 28
+        },
+        {
+          "name": "In sizes: S-L. Cardigan Ladies' ESMARA",
+          "price": "€9.99",
+          "page": 29
+        },
+        {
+          "name": "Jeans",
+          "price": "€15.99",
+          "page": 29
+        },
+        {
+          "name": "Jumper",
+          "price": "€12.99",
+          "page": 29
+        },
+        {
+          "name": "Sleeve Shaping ESMARA",
+          "price": "€7.99",
+          "page": 29
+        },
+        {
+          "name": "hair-drying needs. to suit your individual adjustment of airﬂ ow and heat three speed settings for easy Three temperature settings and",
+          "price": "€39.99",
+          "page": 30
+        },
+        {
+          "name": "hair-drying needs. and heat to suit your individual settings for easy adjustment of airﬂ ow temperature settings and speed hair dryer weighs just 200g.",
+          "price": "€24.99",
+          "page": 30
+        },
+        {
+          "name": "attachments for perfect styling. Premium Multi Styler CIEN",
+          "price": "€59.99",
+          "page": 30
+        },
+        {
+          "name": "help to leave speaker can enhance With Muscle LED TRONIC",
+          "price": "€14.99",
+          "page": 31
+        },
+        {
+          "name": "inductive Bluetooth® p Mirror Mirror",
+          "price": "€29.99",
+          "page": 31
+        },
+        {
+          "name": "With Lidl Plus after minutes es Automatic switch-off tch-off Make-Up Mirror Mirror Illuminated d",
+          "price": "€13.49",
+          "page": 31
+        },
+        {
+          "name": "Lidl Plus minutes es Automatic switch-off tch-off Make-Up Mirror Mirror Illuminated d",
+          "price": "€0.00",
+          "page": 31
+        },
+        {
+          "name": "hair drying. speed settings for customised temperature settings and target temperature for the hair. a gentle 55°C (± 10°C)",
+          "price": "€49.99",
+          "page": 31
+        },
+        {
+          "name": "Shelving Unit Plastic LIVARNO x x 100cm",
+          "price": "€2.99",
+          "page": 32
+        },
+        {
+          "name": "for lighting Ideal for Reading R Light LED LED LE Floor Lamp with LIVARNO LIVARNO LI",
+          "price": "€49.99",
+          "page": 32
+        },
+        {
+          "name": "Bedspread LIVARNO",
+          "price": "€14.99",
+          "page": 32
+        },
+        {
+          "name": "Reading R Light LED LE Floor Lamp with LIVARNO LI Height: H 1.8m",
+          "price": "€0.00",
+          "page": 32
+        },
+        {
+          "name": "LED LE ED Kitchen Kitchen Tap Tap LIVARNO L IVARNO",
+          "price": "€29.99",
+          "page": 32
+        },
+        {
+          "name": "x 80cm 3for2 MIX 'N' MATCH",
+          "price": "€3.99",
+          "page": 33
+        },
+        {
+          "name": "Plant Height: 60-70cm Pot Size: 19cm Snowy Tree in Red Pot and water lightly a bright spot",
+          "price": "€16.99",
+          "page": 34
+        },
+        {
+          "name": "Poinsettia a bright Grown To keep warmth dark this",
+          "price": "€7.99",
+          "page": 34
+        },
+        {
+          "name": "Plant P Height: 75cm Pot P Size: 21cm Potted P Christmas Tree only when the top of the soil feels dry. from cold draughts and radiators,",
+          "price": "€14.99",
+          "page": 34
+        },
+        {
+          "name": "Pot Size: 12cm Poinsettia Medium Irish Grown Indoor In In I",
+          "price": "€3.49",
+          "page": 34
+        },
+        {
+          "name": "Diameter D 60-70cm Christmas C Wreath Irish I Deluxe",
+          "price": "€18.99",
+          "page": 34
+        },
+        {
+          "name": "Diameter D 60-70cm Christmas C Wreath Irish I Deluxe",
+          "price": "€0.00",
+          "page": 34
+        },
+        {
+          "name": "Comes C in Blue, Gold Red. Plant Height: 60cm Pot Size: 17cm Christmas C Tree Decorated",
+          "price": "€11.99",
+          "page": 34
+        },
+        {
+          "name": "Plant Height: 180-210cm Christmas Tree Irish-Grown",
+          "price": "€34.99",
+          "page": 35
+        },
+        {
+          "name": "Plant Height: 25cm Pot Size: 15cm Christmas Pail Red Zinc Each",
+          "price": "€9.99",
+          "page": 35
+        },
+        {
+          "name": "Plant Height: 18cm Pot Size: x 20cm Oval Planter Christmas",
+          "price": "€12.99",
+          "page": 35
+        },
+        {
+          "name": "Plant P Height: 25cm Pot P Size: 25cm Red R Coal Scuttle",
+          "price": "€13.99",
+          "page": 35
+        },
+        {
+          "name": "Plant P Height: 25cm Pot P Size: 25cm Red R Coal Scuttle",
+          "price": "€0.00",
+          "page": 35
+        },
+        {
+          "name": "Plant Height: 18cm Pot Size: x 20cm Oval Planter Christmas",
+          "price": "€0.00",
+          "page": 35
+        },
+        {
+          "name": "Joe Joe Tree Irish From Thu",
+          "price": "€14.99",
+          "page": 35
+        },
+        {
+          "name": "Plant Plant Height: 30cm Pot Pot Size: S 9cm Chri Christmas Tree Sno Snowy From Mon",
+          "price": "€2.99",
+          "page": 35
+        },
+        {
+          "name": "Plant Height: 30-35cm Pot Size: 14cm Plant in Santa Pot Each Table",
+          "price": "€8.99",
+          "page": 35
+        },
+        {
+          "name": "Formula LEGO Assortment Each Soft Toy LUPILU",
+          "price": "€17.99",
+          "page": 36
+        },
+        {
+          "name": "Recommended age: years Squishmallow HugMees SQUISHMALLOW 25cm m",
+          "price": "€8.99",
+          "page": 36
+        },
+        {
+          "name": "LUPILU Art",
+          "price": "€4.99",
+          "page": 36
+        },
+        {
+          "name": "With Lidl Plus sheet over it and trace it. design on it, place a blank Simply place a sheet with a adjustable brightness levels.",
+          "price": "€10.39",
+          "page": 36
+        },
+        {
+          "name": "With Lidl Plus sheet over it and trace it. design on it, place a blank Simply place a sheet with a adjustable brightness levels.",
+          "price": "€0.00",
+          "page": 36
+        },
+        {
+          "name": "CRELANDO SAVE piece piece set set",
+          "price": "€4.99",
+          "page": 36
+        },
+        {
+          "name": "piece piece set set",
+          "price": "€10.00",
+          "page": 36
+        },
+        {
+          "name": "set set",
+          "price": "€0.00",
+          "page": 36
+        },
+        {
+          "name": "contact 60°C -230°C Grill cooking Litre VertiCook SALTER",
+          "price": "€29.99",
+          "page": 37
+        },
+        {
+          "name": "Organiser Kitchen Cupboard SILVERCREST SILVERC ERC CREST functions. function",
+          "price": "€2.99",
+          "page": 37
+        },
+        {
+          "name": "for all standard sink sizes. With extendable frame suitable Extendable Sieve SILVERCREST x x 11cm",
+          "price": "€5.99",
+          "page": 37
+        },
+        {
+          "name": "Fryer 10L",
+          "price": "€79.99",
+          "page": 37
+        },
+        {
+          "name": "F F Fridge id id O O Organiser i i SILVERCREST SILVERCREST preset preset preset cooking cooking cooking functions. function functio temperature range. 60°C -230°C",
+          "price": "€3.49",
+          "page": 37
+        },
+        {
+          "name": "baskets. capacity Air Fryer 10L",
+          "price": "€79.00",
+          "page": 37
+        },
+        {
+          "name": "Heated Heated Overblanket SANITA SANITAS",
+          "price": "€39.99",
+          "page": 38
+        },
+        {
+          "name": "the upper arm. and pulse measurement on Fully automatic blood pressure Pressure Monitor Upper Arm Blood",
+          "price": "€19.99",
+          "page": 38
+        },
+        {
+          "name": "Shoulder Heat Pad SANITAS ANITAS Each Heated Heated Overblanket",
+          "price": "€17.99",
+          "page": 38
+        },
+        {
+          "name": "Underblanket",
+          "price": "€19.99",
+          "page": 38
+        },
+        {
+          "name": "percentage. percentage and bone BMI, calorie Scales",
+          "price": "€1.99",
+          "page": 38
+        },
+        {
+          "name": "Shiatsu SANITAS  pack",
+          "price": "€14.99",
+          "page": 39
+        },
+        {
+          "name": "With Lidl Plus minutes. Automatic c shutoff shutoff after after massage age heads. heads. With th sets sets of of counter-rotating counter-rotating",
+          "price": "€19.99",
+          "page": 39
+        },
+        {
+          "name": "With Lidl Plus minutes. Automatic c shutoff shutoff after after massage age heads. heads. With th sets sets of of counter-rotating counter-rotating",
+          "price": "€0.00",
+          "page": 39
+        },
+        {
+          "name": "loops loops on on poor poor MULTI-BUY MULTI BUY",
+          "price": "€2.00",
+          "page": 39
+        },
+        {
+          "name": "loops loops on on strains. strains. prevent prevent poor poor MULTI-BUY MULTI BUY Trainer",
+          "price": "€0.00",
+          "page": 39
+        },
+        {
+          "name": "MULTI-BUY MULTI-BU MULTI L BU UY",
+          "price": "€1.00",
+          "page": 39
+        },
+        {
+          "name": "Each",
+          "price": "€0.00",
+          "page": 39
+        },
+        {
+          "name": "With With posture posture Long L L g Hot Hot Water Water Bottle Bottle Can Can SENSIPLAST S S In sizes Posture",
+          "price": "€7.99",
+          "page": 39
         }
       ],
       "tags": [
@@ -8709,6 +12071,1079 @@
           "name": "customers or ends ‘Price for Life’ only Plus.",
           "price": "€0.00",
           "page": 32
+        }
+      ],
+      "tags": [
+        "2026",
+        "Q4",
+        "lidl"
+      ],
+      "archive": "2026-Q4"
+    },
+    {
+      "file": "From-Thu-10-12-to-Wed-16-12-December-00.pdf",
+      "path": "lidl/From-Thu-10-12-to-Wed-16-12-December-00.pdf",
+      "pageCount": 42,
+      "items": [
+        {
+          "name": "2.5kg 2.8kg Unsmoked or Applewood Smoked Irish Half Horseshoe",
+          "price": "€14.99",
+          "page": 1
+        },
+        {
+          "name": "\"$3-+AB Cocktail Set Deposit SILVERCREST",
+          "price": "€1.99",
+          "page": 1
+        },
+        {
+          "name": "Spanish Cava Brut DO, ARESTEL Per Pack",
+          "price": "€1.99",
+          "page": 1
+        },
+        {
+          "name": "1kg 500g Broccoli Each",
+          "price": "€0.99",
+          "page": 1
+        },
+        {
+          "name": "With Lidl Plus Piece Cucumber",
+          "price": "€0.69",
+          "page": 2
+        },
+        {
+          "name": "With Lidl Plus Piece Cucumber",
+          "price": "€0.00",
+          "page": 2
+        },
+        {
+          "name": "With Lidl Plus Watermelon",
+          "price": "€0.99",
+          "page": 2
+        },
+        {
+          "name": "With Lidl Plus Watermelon",
+          "price": "€0.00",
+          "page": 2
+        },
+        {
+          "name": "Piece Loose Easy Peelers",
+          "price": "€0.25",
+          "page": 3
+        },
+        {
+          "name": "Piece Pack Gala Apples",
+          "price": "€1.39",
+          "page": 3
+        },
+        {
+          "name": "Broccoli",
+          "price": "€0.99",
+          "page": 3
+        },
+        {
+          "name": "400g Potatoes Microwaveable Baby",
+          "price": "€0.59",
+          "page": 3
+        },
+        {
+          "name": "With Lidl Plus 1kg 600g Irish Crispy Roast Half Duckling DELUXE",
+          "price": "€1.99",
+          "page": 4
+        },
+        {
+          "name": "Half Duckling",
+          "price": "€0.00",
+          "page": 4
+        },
+        {
+          "name": "With Lidl Plus 1kg 390g Day Matured Irish Peppered Sirloin Steaks",
+          "price": "€1.99",
+          "page": 4
+        },
+        {
+          "name": "With 1kg 600g Irish Sirloin Steaks DELUXE",
+          "price": "€0.00",
+          "page": 4
+        },
+        {
+          "name": "Irish Chicken Breast Fillets",
+          "price": "€8.99",
+          "page": 5
+        },
+        {
+          "name": "Pil Pil Garlic Butter King Prawns LIGHTHOUSE BAY Sensational Seafood",
+          "price": "€0.49",
+          "page": 5
+        },
+        {
+          "name": "Apricot Raisin Apple Rosemary Irish Stuffed Pork Fillet DELUXE",
+          "price": "€1.89",
+          "page": 5
+        },
+        {
+          "name": "Fat Irish Lean Pork Mince Family Favourite",
+          "price": "€0.99",
+          "page": 5
+        },
+        {
+          "name": "Chunky Potato Wedges DELUXE",
+          "price": "€0.24",
+          "page": 6
+        },
+        {
+          "name": "Belgian Chocolate Seashells J.D. GROSS",
+          "price": "€0.99",
+          "page": 6
+        },
+        {
+          "name": "Kitchen Towel FLORALYS",
+          "price": "€1.49",
+          "page": 6
+        },
+        {
+          "name": "Piece Piece Firelighters",
+          "price": "€1.99",
+          "page": 6
+        },
+        {
+          "name": "Large Fruit Scone",
+          "price": "€0.55",
+          "page": 6
+        },
+        {
+          "name": "Turn your every day y",
+          "price": "€15.00",
+          "page": 7
+        },
+        {
+          "name": "With Lidl Plus and a hearty stews. chops, c spicy curry, dark chocolate Food F Pairings: Barbecue ribs, lamb earthy e and smooth.",
+          "price": "€2.99",
+          "page": 7
+        },
+        {
+          "name": "With Lidl Plus and a hearty stews. chops, c spicy curry, dark chocolate Food F Pairings: Barbecue ribs, lamb earthy e and smooth.",
+          "price": "€9.99",
+          "page": 7
+        },
+        {
+          "name": "With Lidl Plus tapas, salads and goats cheese. Food Pairing: Seafood, grilled fish, ﬂ oral, mineral and crisp. Tasting Notes: Citrus, stone fruit,",
+          "price": "€1.99",
+          "page": 7
+        },
+        {
+          "name": "With Lidl Plus tapas, salads and goats cheese. Food Pairing: Seafood, grilled fish, W ﬂ oral, mineral and crisp. Tasting Notes: Citrus, stone fruit,",
+          "price": "€11.49",
+          "page": 7
+        },
+        {
+          "name": "Family Soft ANDREX",
+          "price": "€1.99",
+          "page": 8
+        },
+        {
+          "name": "Crinkle Cut Chips MCCAIN",
+          "price": "€4.49",
+          "page": 8
+        },
+        {
+          "name": "%l 568ml Vanilla Ice Cream HB",
+          "price": "€1.99",
+          "page": 8
+        },
+        {
+          "name": "%l 800ml Tomato Ketchup HEINZ",
+          "price": "€1.49",
+          "page": 8
+        },
+        {
+          "name": "!l x 330ml Return Deposit 7UP/PEPSI CLUB ORANGE/",
+          "price": "€0.49",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus 1l x 330ml Alc. Vol. Lager",
+          "price": "€16.99",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 1l x 330ml Alc. Vol. Lager",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With 1l 1l x 558ml Return Deposit Alc. Alc. Vol.",
+          "price": "€14.99",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1l 1l x 558ml x 330ml Return Deposit Alc. Vol. Alc. Vol. Lager",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 1l 1l x 330ml x Alc. Vol. Canadian Beer Alc.",
+          "price": "€12.49",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1l 1l x 330ml x 558ml Alc. Vol. Return Canadian Beer Alc. Vol.",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 1l x 330ml Alc. Alc. Vol. Nastro Azzurro zurro",
+          "price": "€15.99",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1l 700ml x 330ml Alc. Vol. Alc. Vol. Tennessee Nastro Azzurro zurro JACK",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Alc. Vol. Vol. Cognac Cognac MARTEL MARTEL",
+          "price": "€9.99",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Alc. Vol. Vol. Cognac Cognac MARTEL MARTEL",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With 700ml 700ml Alc. Vol. Alc. Alc. Tennessee Whiskey y JACK DANIEL'S",
+          "price": "€2.99",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 700ml 700ml Alc. Vol. Alc. Alc. Vol. Vol. Tennessee Whiskey y Cognac Cognac JACK DANIEL'S MARTEL MARTEL",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "700ml Alc. Vol. Alc. Vodka ABSOLUT",
+          "price": "€2.09",
+          "page": 11
+        },
+        {
+          "name": "1l 1l x 500ml x Return Deposit Alc. Vol. Alc. Lager Lager",
+          "price": "€16.96",
+          "page": 11
+        },
+        {
+          "name": "1l x 500ml Return Deposit Alc. Vol. Lager",
+          "price": "€13.57",
+          "page": 11
+        },
+        {
+          "name": "1l x 440ml Return Deposit Alc. Vol. Lager",
+          "price": "€2.39",
+          "page": 11
+        },
+        {
+          "name": "1l 1l x 500ml x Return Deposit Alc. Vol. Alc. Lager Lager",
+          "price": "€16.96",
+          "page": 11
+        },
+        {
+          "name": "1l x 500ml Return Deposit Alc. Vol. Irish Lager",
+          "price": "€12.62",
+          "page": 11
+        },
+        {
+          "name": "700ml 700ml Alc. Vol. Alc. Irish Whiskey Irish POWERS",
+          "price": "€2.09",
+          "page": 11
+        },
+        {
+          "name": "700ml Alc. Vol. Irish Whiskey JAMESON",
+          "price": "€2.09",
+          "page": 11
+        },
+        {
+          "name": "FOR Duck Spring Rolls DELUXE",
+          "price": "€1.99",
+          "page": 12
+        },
+        {
+          "name": "FOR King Prawns Tempura DELUXE party!",
+          "price": "€1.99",
+          "page": 12
+        },
+        {
+          "name": "FOR Gyoza with Dip Duck DELUXE DELUXE",
+          "price": "€1.99",
+          "page": 12
+        },
+        {
+          "name": "Up to Bruschetta DELUXE",
+          "price": "€4.49",
+          "page": 13
+        },
+        {
+          "name": "French Camembert Wreath Caramelised Red Onion DELUXE",
+          "price": "€4.49",
+          "page": 13
+        },
+        {
+          "name": "Mozzarella Bread with Garlic Christmas Tree DELUXE",
+          "price": "€1.99",
+          "page": 13
+        },
+        {
+          "name": "Paella Bites Vegetable DELUXE",
+          "price": "€1.99",
+          "page": 13
+        },
+        {
+          "name": "Cinnamon Wreath Caramelised Biscuit DELUXE",
+          "price": "€1.99",
+          "page": 13
+        },
+        {
+          "name": "Premium Sausage Rolls DELUXE",
+          "price": "€0.29",
+          "page": 13
+        },
+        {
+          "name": "Indian Selection DELUXE",
+          "price": "€1.99",
+          "page": 13
+        },
+        {
+          "name": "Bao Buns Prawn DELUXE",
+          "price": "€4.29",
+          "page": 13
+        },
+        {
+          "name": "!kg 600g Whole Salmon Side DELUXE A Merry",
+          "price": "€10.79",
+          "page": 14
+        },
+        {
+          "name": "15g cheese and a splash of lemon juice. Vent that has been filled with cream when spooned on top of a Mini Vol au ﬂ avour and is a perfect hors d’oeuvres",
+          "price": "€11.99",
+          "page": 14
+        },
+        {
+          "name": "Lobster Whole Cooked DELUXE",
+          "price": "€12.99",
+          "page": 15
+        },
+        {
+          "name": "Irish Crab Meat DELUXE",
+          "price": "€4.99",
+          "page": 15
+        },
+        {
+          "name": "Argentinian Whole Shrimps DELUXE !\"#$€º",
+          "price": "€6.99",
+          "page": 15
+        },
+        {
+          "name": "Crab Claws Ready to Eat Irish DELUXE Unit Price:",
+          "price": "€4.79",
+          "page": 15
+        },
+        {
+          "name": "Scottish Salmon Beechwood Smoked DELUXE",
+          "price": "€10.49",
+          "page": 15
+        },
+        {
+          "name": "Lobster Tails DELUXE Lobster",
+          "price": "€14.99",
+          "page": 15
+        },
+        {
+          "name": "December. and yours this Christmas. can relax knowing that we’ve which have been independently they’ve been produced to",
+          "price": "€15.00",
+          "page": 16
+        },
+        {
+          "name": "1kg 4kg Outdoor Reared Turkey Bronze Free Range DELUXE",
+          "price": "€49.99",
+          "page": 16
+        },
+        {
+          "name": "1kg 4kg Outdoor Reared Turkey Bronze Free Range DELUXE",
+          "price": "€499.00",
+          "page": 16
+        },
+        {
+          "name": "FROM FROM 1kg Up to 3kg 8kg Whole Turkey Fresh Irish",
+          "price": "€2.99",
+          "page": 17
+        },
+        {
+          "name": "Weight Price Serves Fresh Irish Whole Turkeys From Sun",
+          "price": "€8.99",
+          "page": 17
+        },
+        {
+          "name": "3kg people Weight Price Serves Fresh Irish Whole Turkeys From Sun",
+          "price": "€15.99",
+          "page": 17
+        },
+        {
+          "name": "4kg people 3kg people Weight Price Serves Fresh Irish Whole Turkeys From Sun",
+          "price": "€20.99",
+          "page": 17
+        },
+        {
+          "name": "5kg people 4kg people 3kg people Weight Price Serves Fresh Irish Whole Turkeys",
+          "price": "€25.99",
+          "page": 17
+        },
+        {
+          "name": "6kg people 5kg people 4kg people 3kg people Weight Price Serves",
+          "price": "€30.99",
+          "page": 17
+        },
+        {
+          "name": "7kg people 6kg people 5kg people 4kg people 3kg people",
+          "price": "€35.99",
+          "page": 17
+        },
+        {
+          "name": "1kg 1kg 3.5kg Turkey Joint 1kg 1kg Irish Boned Rolled 4kg 4kg DELUXE Range Range",
+          "price": "€29.99",
+          "page": 17
+        },
+        {
+          "name": "FROM 1kg 1kg Up Up to to 4kg 4kg 5kg 5kg Range Range Whole Wh Turkey Fresh Fresh Irish Iris Free",
+          "price": "€6.99",
+          "page": 17
+        },
+        {
+          "name": "1kg 1kg 1kg 1kg 5kg 3.5kg Whole Turkey rkey Turkey Fresh Irish h Bronze Bronze Irish DELUXE DELUXE",
+          "price": "€39.99",
+          "page": 17
+        },
+        {
+          "name": "Streaky Bacon Lattice Cinnamon Stuffing Wrapped In A With Cranberry, Apricot And Turkey Crown Fresh Irish Stuffed Bronze",
+          "price": "€12.99",
+          "page": 18
+        },
+        {
+          "name": "with Bacon Lattice Irish Turkey Crown Dressed DELUXE",
+          "price": "€29.99",
+          "page": 18
+        },
+        {
+          "name": "Dressed with Bacon Lattice with Irish Bronze Turkey Crown Irish DELUXE",
+          "price": "€29.99",
+          "page": 18
+        },
+        {
+          "name": "FROM Up to Irish Fresh Irish Turkey Crown DELUXE",
+          "price": "€1.99",
+          "page": 18
+        },
+        {
+          "name": "Cranberries with",
+          "price": "€0.99",
+          "page": 19
+        },
+        {
+          "name": "Parsnip Strips Carrot DELUXE",
+          "price": "€1.49",
+          "page": 19
+        },
+        {
+          "name": "Cheese Cauliﬂ ower DELUXE",
+          "price": "€1.49",
+          "page": 19
+        },
+        {
+          "name": "Parsnips Mustard",
+          "price": "€1.99",
+          "page": 19
+        },
+        {
+          "name": "Potatoes Buttery Roast DELUXE",
+          "price": "€1.99",
+          "page": 19
+        },
+        {
+          "name": "Cranberries Bacon Cabbage with Brussel DELUXE",
+          "price": "€0.49",
+          "page": 19
+        },
+        {
+          "name": "2.1kg 2.8kg Lamb Leg Irish West of Ireland DELUXE Lamb",
+          "price": "€14.99",
+          "page": 20
+        },
+        {
+          "name": "650g 800g Leg Irish Rack Of lamb DELUXE Crumb Garlic Rosemary With A",
+          "price": "€29.99",
+          "page": 20
+        },
+        {
+          "name": "650g Irish Boned Rolled Lamb Leg Irish DELUXE importantly, don’t Cabbage with Bramley",
+          "price": "€19.99",
+          "page": 20
+        },
+        {
+          "name": "1.5kg kg With Apricot Cranberry Stuffing Irish Stuffed Carvery Leg of Lamb DELUXE",
+          "price": "€19.99",
+          "page": 20
+        },
+        {
+          "name": "Sausage Meat Irish Premium DELUXE",
+          "price": "€2.29",
+          "page": 21
+        },
+        {
+          "name": "Roasting Joint Fresh Irish Venison",
+          "price": "€12.99",
+          "page": 21
+        },
+        {
+          "name": "Sausage Meat Irish Traditional GLENSALLAGH",
+          "price": "€1.79",
+          "page": 21
+        },
+        {
+          "name": "Day Matured Rib Roast on the Bone Irish Angus DELUXE",
+          "price": "€24.99",
+          "page": 21
+        },
+        {
+          "name": "Up to Day Matured Chateaubriand Irish Angus DELUXE",
+          "price": "€19.99",
+          "page": 21
+        },
+        {
+          "name": "$l 300ml Turkey Gravy Beef Red Wine DELUXE",
+          "price": "€2.19",
+          "page": 21
+        },
+        {
+          "name": "Tiramisù DELUXE",
+          "price": "€3.99",
+          "page": 22
+        },
+        {
+          "name": "Glass Tiramisù in DELUXE",
+          "price": "€2.79",
+          "page": 22
+        },
+        {
+          "name": "!kg 126g Macarons Gift Collection DELUXE",
+          "price": "€4.49",
+          "page": 23
+        },
+        {
+          "name": "!kg 85g Layered Dessert DELUXE",
+          "price": "€1.99",
+          "page": 23
+        },
+        {
+          "name": "!kg 750g Premium Gateau DELUXE",
+          "price": "€7.49",
+          "page": 23
+        },
+        {
+          "name": "!kg Pavlova Stack DELUXE",
+          "price": "€6.79",
+          "page": 23
+        },
+        {
+          "name": "!l 700ml Ice Cream Cakes GELATELLI",
+          "price": "€5.99",
+          "page": 23
+        },
+        {
+          "name": "Up to Cheese Selection Continental DELUXE",
+          "price": "€0.99",
+          "page": 24
+        },
+        {
+          "name": "A&B9C&D Selection French Cheese DELUXE A&B9C&D",
+          "price": "€1.99",
+          "page": 25
+        },
+        {
+          "name": "A&B9C&D Italian Burrata DELUXE A&B9C&D",
+          "price": "€1.99",
+          "page": 25
+        },
+        {
+          "name": "A&B9C&D Di Burrata Stracciatella DELUXE A&B9C&D",
+          "price": "€1.99",
+          "page": 25
+        },
+        {
+          "name": "A&B9C&D Normandie Crémeux De DELUXE",
+          "price": "€0.49",
+          "page": 25
+        },
+        {
+          "name": "A&B9C&D Selection Irish Cheddar DELUXE free",
+          "price": "€0.69",
+          "page": 25
+        },
+        {
+          "name": "A&B9C&D Up to Tipperary Brie Camembert DELUXE",
+          "price": "€0.49",
+          "page": 25
+        },
+        {
+          "name": "A&B9C&D Camembert Di French DELUXE A&B9C&D",
+          "price": "€0.99",
+          "page": 25
+        },
+        {
+          "name": "A&B9C&D White Cheddar Irish Vintage DELUXE DELUXE",
+          "price": "€0.39",
+          "page": 25
+        },
+        {
+          "name": "A&B9C&D Cashel Blue DELUXE A&B9C&D",
+          "price": "€0.99",
+          "page": 25
+        },
+        {
+          "name": "the main event. charcuterie served before Food Pairing: Pâtés and lighter rose petals. cranberry, wild strawberry and",
+          "price": "€1.99",
+          "page": 26
+        },
+        {
+          "name": "and salad. mozzarella, cucumber oysters, smoked salmon, Food Pairing: Prawn cocktail, pear, lemon, acacia and jasmine.",
+          "price": "€1.99",
+          "page": 26
+        },
+        {
+          "name": "with light, fruity desserts. Food Pairing: Pairs wonderfully candy. of green pear and sweet citrus Tasting Notes: Gentle ﬂ avours",
+          "price": "€1.21",
+          "page": 26
+        },
+        {
+          "name": "cheeses. seafood and soft fried calamari, chicken, Food Pairing: Tapas, crisp and bright.",
+          "price": "€1.99",
+          "page": 26
+        },
+        {
+          "name": "seafood, salad and antipasti. with desserts, fruit salad, Food Food Pairing: Light candy. grapefruits and pineapple. of Tasting Notes: Lime, Tasting",
+          "price": "€1.99",
+          "page": 26
+        },
+        {
+          "name": "Whiskey And Pecans Mince Pies Infused With DELUXE",
+          "price": "€5.79",
+          "page": 27
+        },
+        {
+          "name": "Piece Piece Mince Pies FAVORINA",
+          "price": "€2.89",
+          "page": 27
+        },
+        {
+          "name": "Mince Pies Irish Gluten Free FAVORINA",
+          "price": "€2.49",
+          "page": 27
+        },
+        {
+          "name": "shaving attachments. shaping, trimming and 5-in-1: with cutting, clipping, Hair Beard Trimmer CIEN",
+          "price": "€14.99",
+          "page": 28
+        },
+        {
+          "name": "Retro Pocket Games MAD MONKEY",
+          "price": "€9.99",
+          "page": 28
+        },
+        {
+          "name": "Figurine Light-Up Character Each Fully charged in hours",
+          "price": "€5.99",
+          "page": 28
+        },
+        {
+          "name": "(when fully charged) Run time: mins comb attachments: 1/2/3/4mm. Hair Beard Trimmer CIEN",
+          "price": "€9.99",
+          "page": 28
+        },
+        {
+          "name": "Fully charged in hours Up to hours of playback Headphones On-Ear Bluetooth",
+          "price": "€14.99",
+          "page": 28
+        },
+        {
+          "name": "heads for a close shave. spring-loaded shaving shaving heads. system with dual-ring Precision cutting",
+          "price": "€29.99",
+          "page": 28
+        },
+        {
+          "name": "power supply. without an additional Ensures even heat distribution thermoelectric unit. Heat-powered,",
+          "price": "€12.99",
+          "page": 29
+        },
+        {
+          "name": "for convenience. Includes remote control setting (18–45°C). Adjustable temperature mounting materials included.",
+          "price": "€9.99",
+          "page": 29
+        },
+        {
+          "name": "heat settings: 1000/2000W. Adjustable temperature with Fan Heater TRONIC Each",
+          "price": "€9.99",
+          "page": 29
+        },
+        {
+          "name": "(15-35°C) Adjustable temperature temperature and oscillation. easy setting of time,",
+          "price": "€1.99",
+          "page": 29
+        },
+        {
+          "name": "for easy transportation. castors and recessed handle settings (600/900/1500W). Variable thermostat and heat Oil-Filled Radiator",
+          "price": "€29.99",
+          "page": 29
+        },
+        {
+          "name": "light tones: Under-Cabinet Light x x 2.4cm",
+          "price": "€6.99",
+          "page": 30
+        },
+        {
+          "name": "450lm. or cool white. warm white, With white",
+          "price": "€7.99",
+          "page": 30
+        },
+        {
+          "name": "day night night motion). adjustable modes (continuous LED Outdoor Light LIVARNO neutral",
+          "price": "€19.99",
+          "page": 30
+        },
+        {
+          "name": "folded x x 4.1cm (W x H x D) Dimensions: open x x 28.5cm, Each",
+          "price": "€3.99",
+          "page": 30
+        },
+        {
+          "name": "x cm 150kg Max. motion detector. Each",
+          "price": "€1.99",
+          "page": 30
+        },
+        {
+          "name": "with Power tablets devices such for devices.",
+          "price": "€2.99",
+          "page": 30
+        },
+        {
+          "name": "mites protection extract Pillow Neck",
+          "price": "€12.99",
+          "page": 31
+        },
+        {
+          "name": "suitable for breathing. shaped Pillow 48cm",
+          "price": "€6.99",
+          "page": 31
+        },
+        {
+          "name": "Double: x 200cm King: Fits mattresses up to 20cm deep. Jersey Fitted Sheet LIVARNO",
+          "price": "€4.99",
+          "page": 31
+        },
+        {
+          "name": "ideal for 200cm King: x 200cm against for reliable 20cm deep. With margosa Support",
+          "price": "€5.99",
+          "page": 31
+        },
+        {
+          "name": "King: x cm Double: x cm",
+          "price": "€2.99",
+          "page": 31
+        },
+        {
+          "name": "Double: x cm Single: x 200cm spring/autumn. summer duvet and a duvet for Combi duvet with a lightweight",
+          "price": "€4.99",
+          "page": 31
+        },
+        {
+          "name": "Single: x 200cm spring/autumn. summer duvet and a duvet for Combi duvet with a lightweight All Seasons Duvet",
+          "price": "€19.99",
+          "page": 31
+        },
+        {
+          "name": "Plant Height: 45cm Pot Size: 17cm Poinsettia Irish Grown Large",
+          "price": "€7.99",
+          "page": 32
+        },
+        {
+          "name": "Plant Height: 32-40cm Pot Size: 12cm Medium Poinsettia Irish Grown",
+          "price": "€3.49",
+          "page": 32
+        },
+        {
+          "name": "Plant Height: 35cm Pot Size: 17cm Christmas Cactus Indoor Premium",
+          "price": "€8.99",
+          "page": 32
+        },
+        {
+          "name": "or White Rose Choose from White Kalanchoe Plant Height: 28-30cm Pot Size: 12cm Frosty Kalanchoe",
+          "price": "€6.99",
+          "page": 33
+        },
+        {
+          "name": "Conifer",
+          "price": "€5.99",
+          "page": 33
+        },
+        {
+          "name": "Plant Height: 20-25cm Pot Size: 18cm Christmas Mixed Basket",
+          "price": "€9.99",
+          "page": 33
+        },
+        {
+          "name": "9cm Plant in",
+          "price": "€4.99",
+          "page": 33
+        },
+        {
+          "name": "liquids: max. 120ml Capacity: dust: max. 400ml; For wet and dry cleaning. Vacuum Cleaner Cordless Hand-Held",
+          "price": "€19.99",
+          "page": 34
+        },
+        {
+          "name": "Water tank capacity (fresh water): 115ml Dust container volume: 400ml the charging station. Automatically returns to day-by-day programming.",
+          "price": "€9.99",
+          "page": 34
+        },
+        {
+          "name": "cleaner.",
+          "price": "€119.99",
+          "page": 34
+        },
+        {
+          "name": "Dust container: 400ml clean expelled air. HEPA filter removes dust for extra 2-in-1 Vacuum Cleaner SILVERCREST",
+          "price": "€29.99",
+          "page": 35
+        },
+        {
+          "name": "Removable water tank (max. 250ml) Garment Steamer SILVERCREST",
+          "price": "€19.99",
+          "page": 35
+        },
+        {
+          "name": "Dust tank capacity: 1.2L speed settings. minutes run time. hour charge time. Vacuum Cleaner",
+          "price": "€49.99",
+          "page": 35
+        },
+        {
+          "name": "beater sterilisation mites,",
+          "price": "€19.99",
+          "page": 35
+        },
+        {
+          "name": "Removable lint container. cutting lengths and speeds. Fabric Shaver SILVERCREST",
+          "price": "€2.99",
+          "page": 35
+        },
+        {
+          "name": "for washing machine loads. Drying length 30m suitable Tower Clothes Airer Max. load: 15kg folded up x x 2cm",
+          "price": "€19.99",
+          "page": 36
+        },
+        {
+          "name": "Extendable from to 200cm Total drying space: 31m XL Black Clothes Airer",
+          "price": "€29.99",
+          "page": 36
+        },
+        {
+          "name": "27cm; Dimensions: Dip Bowl Set piece SILVERCREST x x 4.3cm",
+          "price": "€9.99",
+          "page": 37
+        },
+        {
+          "name": "Martini Glasses Gin Glasses SILVERCREST pack",
+          "price": "€5.99",
+          "page": 37
+        },
+        {
+          "name": "Cocktail Set SILVERCREST piece set",
+          "price": "€1.99",
+          "page": 37
+        },
+        {
+          "name": "Glasses Assortment SILVERCREST Per Set",
+          "price": "€5.99",
+          "page": 37
+        },
+        {
+          "name": "Assortment Glasses LEONARDO pack pack",
+          "price": "€8.99",
+          "page": 37
+        },
+        {
+          "name": "Handheld Quick SINGER",
+          "price": "€9.99",
+          "page": 38
+        },
+        {
+          "name": "with 2-way zip. Padded main compartment Sewing Machine Bag CRELANDO Maximum load: 14kg",
+          "price": "€9.99",
+          "page": 38
+        },
+        {
+          "name": "SAVE Sewing Machine SINGER Offer Highlight",
+          "price": "€119.99",
+          "page": 38
+        },
+        {
+          "name": "Sewing Machine SINGER Offer Highlight",
+          "price": "€30.00",
+          "page": 38
+        },
+        {
+          "name": "S-XL. Jacket Thermal Unit brightness",
+          "price": "€12.99",
+          "page": 39
+        },
+        {
+          "name": "system LED Lights piece set",
+          "price": "€10.99",
+          "page": 39
+        },
+        {
+          "name": "modes. rear light Light Per system Set",
+          "price": "€11.99",
+          "page": 39
+        },
+        {
+          "name": "With reﬂ ective decorative element. Water-repellent. Wind-resistant. In sizes: S-XL. Cycling Gloves CRIVIT",
+          "price": "€0.99",
+          "page": 39
+        },
+        {
+          "name": "Dental Sticks Chunks in Dog Chewy WORLD WORLD MAX MAX MILA’S With Lidl Plus Each",
+          "price": "€0.58",
+          "page": 41
+        },
+        {
+          "name": "Each Each With Lidl Plus 1kg x 400g",
+          "price": "€0.64",
+          "page": 41
+        },
+        {
+          "name": "Chunks in Jelly WORLD MAX MILA’S With Lidl Plus Each",
+          "price": "€0.62",
+          "page": 41
+        },
+        {
+          "name": "Each With Lidl Plus 1kg",
+          "price": "€0.69",
+          "page": 41
+        },
+        {
+          "name": "Dental Dog Chewy WORLD With Lidl Plus MAX 1kg",
+          "price": "€0.77",
+          "page": 41
+        },
+        {
+          "name": "300g Adult Pâté WORLD MAX MILA’S Each",
+          "price": "€0.85",
+          "page": 41
+        },
+        {
+          "name": "With Lidl Plus 1kg 100g Adult Pâté WORLD",
+          "price": "€0.35",
+          "page": 41
+        },
+        {
+          "name": "1kg 1kg 100g x 400g Adult Pâté In Jelly WORLD Cat Food MAX MILA’S WORLD",
+          "price": "€0.39",
+          "page": 41
+        },
+        {
+          "name": "With Lidl Plus 1kg x 400g In Jelly Cat Food Chunks",
+          "price": "€1.02",
+          "page": 41
+        },
+        {
+          "name": "x 400g In Jelly Cat Food Chunks WORLD MAX MILA’S",
+          "price": "€6.69",
+          "page": 41
+        },
+        {
+          "name": "With Lidl Plus 1kg x 400g In Jelly Cat Food Chunks",
+          "price": "€1.14",
+          "page": 41
+        },
+        {
+          "name": "1kg 1kg x 400g x 400g In Jelly In Jelly Cat Food Chunks Cat WORLD WORLD",
+          "price": "€3.49",
+          "page": 41
+        },
+        {
+          "name": "Each With Lidl Plus 1kg",
+          "price": "€0.00",
+          "page": 41
+        },
+        {
+          "name": "Each With Lidl Plus 1kg x 400g",
+          "price": "€0.00",
+          "page": 41
+        },
+        {
+          "name": "With Lidl Plus 750ml Alc. Vol. Italian Frizzante,",
+          "price": "€1.21",
+          "page": 42
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 750ml 700ml Alc. Vol. Alc. Vol. Italian Irish Whiskey Frizzante, JAMESON",
+          "price": "€0.00",
+          "page": 42
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Vodka SMIRNOFF",
+          "price": "€0.71",
+          "page": 42
+        },
+        {
+          "name": "With Lidl Plus With Lidl 700ml 750ml Alc. Vol. Alc. Vol. Vodka Italian SMIRNOFF Frizzante,",
+          "price": "€0.00",
+          "page": 42
+        },
+        {
+          "name": "With Lidl Plus 1l x 500ml Return Deposit Alc. Vol.",
+          "price": "€19.88",
+          "page": 42
+        },
+        {
+          "name": "With Lidl Plus With 1l 1l x 500ml x Return Deposit Alc. Vol. Alc. Vol.",
+          "price": "€0.00",
+          "page": 42
+        },
+        {
+          "name": "With Lidl Plus 1l x 440ml Return Deposit Alc. Vol.",
+          "price": "€2.39",
+          "page": 42
+        },
+        {
+          "name": "With Lidl Plus 1l x 440ml Return Deposit Alc. Vol.",
+          "price": "€0.00",
+          "page": 42
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Irish Whiskey JAMESON",
+          "price": "€2.09",
+          "page": 42
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Irish Whiskey JAMESON",
+          "price": "€0.00",
+          "page": 42
+        },
+        {
+          "name": "With Lidl Plus 1l 1l x 500ml Return Deposit Alc. Vol. Alc.",
+          "price": "€5.45",
+          "page": 42
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1l 1l x 500ml x 440ml Return Deposit Return Alc. Vol. Alc. Vol.",
+          "price": "€0.00",
+          "page": 42
         }
       ],
       "tags": [
@@ -10360,6 +14795,1114 @@
           "name": "Toy Power LUPILU",
           "price": "€9.99",
           "page": 32
+        }
+      ],
+      "tags": [
+        "2026",
+        "Q4",
+        "lidl"
+      ],
+      "archive": "2026-Q4"
+    },
+    {
+      "file": "From-Thu-17-12-to-Thu-24-12-December-00.pdf",
+      "path": "lidl/From-Thu-17-12-to-Thu-24-12-December-00.pdf",
+      "pageCount": 40,
+      "items": [
+        {
+          "name": "the Bord Bia Assured Quality Mark. Irish whole turkey stamped with Juicy and tender fresh Turkey 3kg-8kg Fresh Irish Whole On",
+          "price": "€8.99",
+          "page": 1
+        },
+        {
+          "name": "With Lidl Plus Alc. Vol. 750ml Italian Frizzante, e,",
+          "price": "€1.21",
+          "page": 1
+        },
+        {
+          "name": "750ml Turkey Italian Fresh Frizzante, e, Prosecco o ALLINI",
+          "price": "€7.99",
+          "page": 1
+        },
+        {
+          "name": "Vegetables Christmas SUPER SAVERS From the Bord Bia",
+          "price": "€0.49",
+          "page": 1
+        },
+        {
+          "name": "With Lidl Plus Brussels Sprouts FARRELLğS",
+          "price": "€0.00",
+          "page": 2
+        },
+        {
+          "name": "With Lidl Plus Piece Honeydew Melon",
+          "price": "€0.99",
+          "page": 2
+        },
+        {
+          "name": "With Lidl Plus Piece Honeydew Melon",
+          "price": "€0.00",
+          "page": 2
+        },
+        {
+          "name": "With Lidl Plus 1kg 500g Irish Brussels Sprouts FARRELLğS",
+          "price": "€0.49",
+          "page": 2
+        },
+        {
+          "name": "With Lidl Plus 1kg 500g 500g Lemons Lemons",
+          "price": "€0.49",
+          "page": 2
+        },
+        {
+          "name": "With Lidl Plus Lemons Lemons",
+          "price": "€0.00",
+          "page": 2
+        },
+        {
+          "name": "Irish Rooster Potatoes FARRELL'S",
+          "price": "€0.49",
+          "page": 3
+        },
+        {
+          "name": "Irish Carrots FARRELL'S",
+          "price": "€0.49",
+          "page": 3
+        },
+        {
+          "name": "Irish Parsnips FARRELL'S",
+          "price": "€0.49",
+          "page": 3
+        },
+        {
+          "name": "Irish Brown Onions FARRELLğS",
+          "price": "€0.49",
+          "page": 3
+        },
+        {
+          "name": "With Lidl Plus 1kg 500g Fat Irish Lean Pork Mince",
+          "price": "€0.99",
+          "page": 4
+        },
+        {
+          "name": "Plus Pork Mince Warmer",
+          "price": "€0.00",
+          "page": 4
+        },
+        {
+          "name": "With Lidl Plus 1kg Irish Pork Loin Roast Week of the",
+          "price": "€8.99",
+          "page": 4
+        },
+        {
+          "name": "Plus Loin Roast",
+          "price": "€0.00",
+          "page": 4
+        },
+        {
+          "name": "With Lidl Plus 1kg 454g Fat Irish Angus Steak Mince",
+          "price": "€4.99",
+          "page": 5
+        },
+        {
+          "name": "Plus 1kg 350g Plain Steak Mince Garlic",
+          "price": "€0.00",
+          "page": 5
+        },
+        {
+          "name": "With Lidl Plus 1kg 350g Plain Garlic Pepper",
+          "price": "€8.69",
+          "page": 5
+        },
+        {
+          "name": "Plus Breast Fillets",
+          "price": "€0.00",
+          "page": 5
+        },
+        {
+          "name": "With Lidl Plus 1kg 180g Pil Pil Garlic Butter",
+          "price": "€0.49",
+          "page": 5
+        },
+        {
+          "name": "Plus With 1kg 690g Breast Irish",
+          "price": "€0.00",
+          "page": 5
+        },
+        {
+          "name": "With Lidl Plus 1kg 690g Breast Fillets Irish Chicken",
+          "price": "€8.99",
+          "page": 5
+        },
+        {
+          "name": "Plus Favourite",
+          "price": "€0.00",
+          "page": 5
+        },
+        {
+          "name": "Bread Brown Irish With Lidl Plus",
+          "price": "€1.89",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus",
+          "price": "€0.00",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus 1kg Unit 250g 1l Manuka Honey DELUXE LUXE",
+          "price": "€8.49",
+          "page": 6
+        },
+        {
+          "name": "MIX 'N' With Lidl Plus 1kg Unit Price: 250g 1l Manuka Honey 100ml",
+          "price": "€0.00",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus 1kg x 100g Crème Brûlée DELUXE",
+          "price": "€0.24",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus 1kg x 100g Crème Brûlée DELUXE",
+          "price": "€0.00",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus 1kg 288g Yorkshire Pudding Beef Dripping",
+          "price": "€1.79",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1kg 1kg 288g 250g Yorkshire Pudding Manuka Beef Dripping DELUXE LUXE",
+          "price": "€0.00",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus With 1l 1kg Ice Cream Tubs x DAIRY FARM",
+          "price": "€1.49",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1l 1kg Ice Cream Tubs x 100g DAIRY FARM Crème Brûlée DELUXE",
+          "price": "€0.00",
+          "page": 6
+        },
+        {
+          "name": "With Lidl Plus shrimp, fried chicken, or Comté. Food Pairing: Oysters, sushi, lifted by light brioche complexity. apple with a yellow-plum note,",
+          "price": "€17.99",
+          "page": 7
+        },
+        {
+          "name": "shrimp, fried chicken, or Comté. Food Pairing: Oysters, sushi, lifted by light brioche complexity. apple with a yellow-plum note, Tasting Notes: Lemon zest and",
+          "price": "€0.00",
+          "page": 7
+        },
+        {
+          "name": "With Lidl Plus Prosciutto-wrapped melon. aperitivo or alongside Food Pairing: Fantastic as an balanced.",
+          "price": "€1.99",
+          "page": 7
+        },
+        {
+          "name": "Prosciutto-wrapped melon. aperitivo or alongside Food Pairing: Fantastic as an balanced. ﬂ avours; soft, aromatic, and",
+          "price": "€0.00",
+          "page": 7
+        },
+        {
+          "name": "With Lidl Plus 1kg 170g Mustard COLMAN'S",
+          "price": "€0.75",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1kg 1l 170g 800ml Mustard Tomato COLMAN'S HEINZ HEINZ",
+          "price": "€0.00",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus 1kg Unit 200g 1kg Cream Cheese 165g PHILADELPHIA PHILADELPHIA",
+          "price": "€1.99",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus MIX 'N 1kg Unit Price: 200g 1kg Cream Cheese 165g PHILADELPHIA PHILADELPHIA PRINGLES LES",
+          "price": "€0.00",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus 1kg 200g Cream Crackers s JACOB'S",
+          "price": "€1.49",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus 1kg 200g Cream Crackers s JACOB'S",
+          "price": "€0.00",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus 1l 800ml Tomato Ketchup chup hup HEINZ HEINZ",
+          "price": "€1.49",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1l 1kg 800ml 600g Tomato Ketchup chup hup Mayonnaise HEINZ HEINZ HELLMANN'S",
+          "price": "€0.00",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus 1kg 600g Mayonnaise HELLMANN'S",
+          "price": "€4.49",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus 1kg 600g Mayonnaise HELLMANN'S",
+          "price": "€0.00",
+          "page": 8
+        },
+        {
+          "name": "With Lidl Plus Piece Pieces Original Blend Tea Bags Deposit LYONS",
+          "price": "€0.99",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus Piece Pieces Original Blend Tea Bags LYONS",
+          "price": "€0.00",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus sheets x sheets Toilet Tissue CUSHELLE",
+          "price": "€11.99",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus sheets x sheets Toilet Tissue CUSHELLE",
+          "price": "€0.00",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus 1kg 1kg 112g Stock S Pots KNORR K",
+          "price": "€1.99",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1kg 1kg 112g 190g Stock S Pots Coffee Rich KNORR K Instant",
+          "price": "€0.00",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus piece =Up to pieces Quantum/Ultimate FINISH",
+          "price": "€1.99",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus piece =Up to sheets pieces x sheets Quantum/Ultimate Toilet Tissue FINISH CUSHELLE",
+          "price": "€0.00",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus 1l 800ml Cleaning Spray FLASH",
+          "price": "€0.99",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus piece =Up to 800ml pieces Cleaning Spray Quantum/Ultimate FLASH FINISH",
+          "price": "€0.00",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus 1kg 190g Coffee Rich Instant",
+          "price": "€1.99",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus 190g Coffee Rich Instant KENCO",
+          "price": "€0.00",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus 1kg 180g Granules l Gravy avy",
+          "price": "€1.49",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 1kg 1kg 180g 112g Granules l Stock S Pots Gravy avy KNORR K",
+          "price": "€0.00",
+          "page": 9
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Cream Liqueur Original Irish",
+          "price": "€1.49",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 700ml 700ml Alc. Vol. Alc. Vol. Cream Liqueur Brandy Original Irish HENNESSY HENNESSY",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With 700ml 700ml Alc. Vol. Alc. Aperitivo APEROL",
+          "price": "€16.99",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 700ml 700ml Alc. Vol. Alc. Vol. Aperitivo Cream APEROL Original",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Brandy HENNESSY HENNESSY",
+          "price": "€6.99",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Brandy HENNESSY HENNESSY",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Cognac MARTEL",
+          "price": "€9.99",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Cognac MARTEL",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With 700ml 700ml Alc. Vol. Alc. Whiskey Tennessee",
+          "price": "€2.99",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus 700ml 700ml Alc. Vol. Alc. Vol. Whiskey Cognac Tennessee MARTEL",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus 700ml Alc. Vol. Whiskey Whis Crested Crested",
+          "price": "€4.99",
+          "page": 10
+        },
+        {
+          "name": "With Lidl Plus With Lidl 700ml 700ml Alc. Vol. Alc. Vol. Whiskey Whis Whiskey Crested Crested Tennessee",
+          "price": "€0.00",
+          "page": 10
+        },
+        {
+          "name": "hours of party fun. Integrated battery for up to your smartphone via Bluetooth. Wireless music streaming from Microphone",
+          "price": "€19.99",
+          "page": 11
+        },
+        {
+          "name": "700ml Alc. Vol. Pink Gin BEEFEATER",
+          "price": "€0.71",
+          "page": 11
+        },
+        {
+          "name": "700ml Alc. Vol. Irish Whiskey",
+          "price": "€2.09",
+          "page": 11
+        },
+        {
+          "name": "!l x 500ml Return Deposit Alc. Vol. Lager",
+          "price": "€5.45",
+          "page": 11
+        },
+        {
+          "name": "!l x 500ml Return Deposit Alc. Vol. Lager",
+          "price": "€5.45",
+          "page": 11
+        },
+        {
+          "name": "!l !l x 440ml x Return Deposit Alc. Vol. Alc. Lager Lager",
+          "price": "€2.39",
+          "page": 11
+        },
+        {
+          "name": "With Lidl Plus and sushi. goat cheese, roasted chicken n Food Pairing: Grilled fish, undertones of ﬂ int",
+          "price": "€12.29",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus and sushi. goat cheese, roasted chicken n Food Pairing: Grilled fish, undertones of ﬂ int",
+          "price": "€0.00",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus dishes and seafood. Food Pairing: Light fish textured, fresh and dry. citrus, hint of herbs,",
+          "price": "€0.19",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus dishes and seafood. and camembert. Food Pairing: Light fish semi soft cheeses textured, fresh and dry. prawns, roasted citrus, hint of herbs, Food Pairings:",
+          "price": "€0.00",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus and camembert. semi soft cheeses like brie prawns, roasted chicken, Food Pairings: Grilled",
+          "price": "€0.49",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus With Lidl and camembert. cranberry semi soft cheeses like brie well to herby prawns, roasted chicken, Food Pairing: Food Pairings: Grilled and zesty.",
+          "price": "€0.00",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus cranberry sauce. well to herby stuffing and Food Pairing: Stands up and zesty.",
+          "price": "€2.19",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus cranberry sauce. well to herby stuffing and Food Pairing: Stands up and zesty.",
+          "price": "€0.00",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus With chicken. cheese, or herb-roasted own shrimp, salad, sushi, goat a at Can Food Pairing: Grilled and",
+          "price": "€2.99",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus With Lidl Plus chicken. aperitif. cheese, or herb-roasted own as a delightful shrimp, salad, sushi, goat a at Can also be enjoyed Food Pairing: Grilled and olive oil-based",
+          "price": "€0.00",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus aperitif. own as a delightful Can also be enjoyed on its and olive oil-based dishes.",
+          "price": "€1.69",
+          "page": 12
+        },
+        {
+          "name": "With Lidl Plus With Lidl aperitif. and sushi. own as a delightful goat cheese, Can also be enjoyed on its Food Pairing: and olive oil-based dishes. undertones",
+          "price": "€0.00",
+          "page": 12
+        },
+        {
+          "name": "roast chicken. crudo, sushi, chèvre and Food Pairing: Oysters, minerality and a long finish. with bright acidity, chalky",
+          "price": "€11.19",
+          "page": 13
+        },
+        {
+          "name": "cheeses, and mushroom dishes. such as beef, lamb, and pork, hard Food Pairing: Grilled red meats of chocolate, spice, and ﬂ oral notes. such as blackberry and plum, hints",
+          "price": "€0.19",
+          "page": 13
+        },
+        {
+          "name": "cheeses. vegetables and fine mushroom dishes, roasted meats, duck confit, Food Pairing: Grilled",
+          "price": "€1.99",
+          "page": 13
+        },
+        {
+          "name": "aged cheeses or dark chocolate. Food Pairing: Grilled beef, lamb, Gives a rich and velvety texture. notes. fruits with subtle notes of vanilla. hints Tasting Notes: Aromas of black",
+          "price": "€2.99",
+          "page": 13
+        },
+        {
+          "name": "cheeses. mushroom risotto and aged rich stews, game dishes, Food Pairing: Lamb tagine, intense.",
+          "price": "€12.99",
+          "page": 13
+        },
+        {
+          "name": "appetizers. goat cheese, Thai cuisine and Food Pairing: Fresh fish, salads, structured and vibrant. Tasting Notes: Fruity, earthy, spicy,",
+          "price": "€2.99",
+          "page": 13
+        },
+        {
+          "name": "FOR King Prawns Tempura DELUXE",
+          "price": "€1.99",
+          "page": 14
+        },
+        {
+          "name": "FOR Prawn Bao Buns DELUXE",
+          "price": "€4.29",
+          "page": 14
+        },
+        {
+          "name": "FOR Gyoza with Dip King DELUXE party!",
+          "price": "€1.99",
+          "page": 14
+        },
+        {
+          "name": "Up to Bruschetta DELUXE",
+          "price": "€4.49",
+          "page": 15
+        },
+        {
+          "name": "Garlic Mozzarella Christmas Tree Bread with DELUXE",
+          "price": "€1.99",
+          "page": 15
+        },
+        {
+          "name": "Cinnamon Wreath Caramelised Biscuit DELUXE",
+          "price": "€1.99",
+          "page": 15
+        },
+        {
+          "name": "Duck Spring Rolls DELUXE",
+          "price": "€1.99",
+          "page": 15
+        },
+        {
+          "name": "Sausage Rolls Premium DELUXE",
+          "price": "€0.29",
+          "page": 15
+        },
+        {
+          "name": "King Prawn Ring Wild DELUXE",
+          "price": "€4.99",
+          "page": 16
+        },
+        {
+          "name": "Wild Atlantic Prawns DELUXE",
+          "price": "€4.99",
+          "page": 16
+        },
+        {
+          "name": "King Prawn Selection DELUXE",
+          "price": "€3.99",
+          "page": 16
+        },
+        {
+          "name": "Irish Crab Claws DELUXE",
+          "price": "€4.79",
+          "page": 17
+        },
+        {
+          "name": "Scallops and Prawns Wild Atlantic DELUXE Irish Crab Meat",
+          "price": "€6.99",
+          "page": 17
+        },
+        {
+          "name": "Pâté Selection DELUXE Scalllops",
+          "price": "€3.99",
+          "page": 17
+        },
+        {
+          "name": "Scalllops Atlantic King DELUXE Scallops and Prawns",
+          "price": "€8.45",
+          "page": 17
+        },
+        {
+          "name": "Irish Crab Meat DELUXE Irish Crab Claws DELUXE",
+          "price": "€4.99",
+          "page": 17
+        },
+        {
+          "name": "White Sturgeon Caviar DELUXE",
+          "price": "€11.99",
+          "page": 17
+        },
+        {
+          "name": "1kg 4kg Outdoor Reared Turkey Bronze Free Range DELUXE",
+          "price": "€49.99",
+          "page": 18
+        },
+        {
+          "name": "FROM 1kg Up To 3kg 8kg Turkey Fresh Irish Whole",
+          "price": "€2.99",
+          "page": 19
+        },
+        {
+          "name": "1kg 1kg 1kg 1kg 5kg 5kg 3.5kg 3.5kg Whole Whole Turkey Turkey Fresh Fresh Irish Irish Bronze Bronze Irish Irish DELUXE",
+          "price": "€39.99",
+          "page": 19
+        },
+        {
+          "name": "1kg 1kg 3.5kg 3.5kg Turkey Turke Joint 1kg Irish Irish Boned Rolled DELUXE",
+          "price": "€29.99",
+          "page": 19
+        },
+        {
+          "name": "Weight Price Serves Fresh Irish Whole Turkeys From Sun",
+          "price": "€8.99",
+          "page": 19
+        },
+        {
+          "name": "3kg people Weight Price Serves Fresh Irish Whole Turkeys From Sun",
+          "price": "€15.99",
+          "page": 19
+        },
+        {
+          "name": "4kg people 3kg people Weight Price Serves Fresh Irish Whole Turkeys From Sun",
+          "price": "€20.99",
+          "page": 19
+        },
+        {
+          "name": "5kg people 4kg people 3kg people Weight Price Serves Fresh Irish Whole Turkeys",
+          "price": "€25.99",
+          "page": 19
+        },
+        {
+          "name": "6kg people 5kg people 4kg people 3kg people Weight Price Serves",
+          "price": "€30.99",
+          "page": 19
+        },
+        {
+          "name": "7kg people 6kg people 5kg people 4kg people 3kg people",
+          "price": "€35.99",
+          "page": 19
+        },
+        {
+          "name": "FROM 1kg Up to 4kg-5kg Range Whole Turkey Fresh Irish Free",
+          "price": "€6.99",
+          "page": 19
+        },
+        {
+          "name": "Dressed with Bacon Lattice Irish Bronze Turkey Crown DELUXE",
+          "price": "€9.99",
+          "page": 20
+        },
+        {
+          "name": "A Streaky Bacon Lattice Stuffing Wrapped In And Cinnamon With Cranberry, Apricot Bronze Turkey Crown",
+          "price": "€32.99",
+          "page": 20
+        },
+        {
+          "name": "Lattice with Bacon Crown Dressed Irish Turkey DELUXE",
+          "price": "€29.99",
+          "page": 20
+        },
+        {
+          "name": "Up to Turkey Crown Fresh Irish",
+          "price": "€1.99",
+          "page": 20
+        },
+        {
+          "name": "Horseshoe Ham Irish Dry Cured Half DELUXE",
+          "price": "€19.99",
+          "page": 21
+        },
+        {
+          "name": "Ham Fillet Irish Unsmoked Cauliﬂ ower Cheese DELUXE",
+          "price": "€13.99",
+          "page": 21
+        },
+        {
+          "name": "Glaze Ham with",
+          "price": "€22.99",
+          "page": 21
+        },
+        {
+          "name": "Mashed Potato",
+          "price": "€0.49",
+          "page": 21
+        },
+        {
+          "name": "ower Cheese Creamy CHEF",
+          "price": "€1.49",
+          "page": 21
+        },
+        {
+          "name": "Cranberries Bacon and Sprouts with Brussels DELUXE",
+          "price": "€0.99",
+          "page": 21
+        },
+        {
+          "name": "Potatoes Buttery Roast DELUXE",
+          "price": "€1.99",
+          "page": 21
+        },
+        {
+          "name": "Venison Steak Roasting Wild Irish Game Fresh Irish",
+          "price": "€9.99",
+          "page": 22
+        },
+        {
+          "name": "Day Matured With Rosemary Pepper Butter Irish Centre Cut Beef Sirloin DELUXE",
+          "price": "€22.99",
+          "page": 22
+        },
+        {
+          "name": "Roasting Joint Fresh Irish Venison",
+          "price": "€12.99",
+          "page": 22
+        },
+        {
+          "name": "With Lidl Plus Day Up to With Irish Day Matured DELUXE Chateaubriand",
+          "price": "€19.99",
+          "page": 22
+        },
+        {
+          "name": "Day Matured Roast on the Bone Irish Angus Rib DELUXE Thu",
+          "price": "€24.99",
+          "page": 22
+        },
+        {
+          "name": "650g 800g With A Rosemary Garlic Crumb Irish Rack Of Lamb DELUXE Per",
+          "price": "€29.99",
+          "page": 23
+        },
+        {
+          "name": "Parsnip Strips DELUXE",
+          "price": "€1.49",
+          "page": 23
+        },
+        {
+          "name": "Parsnip Mash Carrot DELUXE",
+          "price": "€0.49",
+          "page": 23
+        },
+        {
+          "name": "1.5kg 1.75kg With Apricot Cranberry Stuffing Irish Stuffed Carvery Leg of Lamb DELUXE !kg",
+          "price": "€19.99",
+          "page": 23
+        },
+        {
+          "name": "!kg 350g Apple Cranberries Red Cabbage with DELUXE",
+          "price": "€0.49",
+          "page": 23
+        },
+        {
+          "name": "Roast Parsnips Honey DELUXE",
+          "price": "€1.99",
+          "page": 23
+        },
+        {
+          "name": "Premium Gateau DELUXE",
+          "price": "€7.49",
+          "page": 24
+        },
+        {
+          "name": "Irish Cream Triﬂ es DELUXE",
+          "price": "€5.49",
+          "page": 24
+        },
+        {
+          "name": "Pavlova Stack DELUXE",
+          "price": "€6.79",
+          "page": 25
+        },
+        {
+          "name": "%l 585ml Freshly Whipped Cream BAILEYS",
+          "price": "€4.29",
+          "page": 25
+        },
+        {
+          "name": "Vanilla Custard Madagascan DELUXE %l 750ml",
+          "price": "€2.99",
+          "page": 25
+        },
+        {
+          "name": "%l 750ml Fresh Irish Cream COOLREE",
+          "price": "€3.99",
+          "page": 25
+        },
+        {
+          "name": "%l 500ml Irish Double Cream COOLREE",
+          "price": "€2.75",
+          "page": 25
+        },
+        {
+          "name": "Christmas Cake Bar Irish Top Iced DELUXE Cake",
+          "price": "€5.99",
+          "page": 26
+        },
+        {
+          "name": "Brandy Butter DELUXE",
+          "price": "€2.99",
+          "page": 27
+        },
+        {
+          "name": "Pudding Dundalgan Pudding",
+          "price": "€7.99",
+          "page": 27
+        },
+        {
+          "name": "Christmas Pudding Irish Jewel Topped DELUXE",
+          "price": "€9.99",
+          "page": 27
+        },
+        {
+          "name": "$l 250ml Brandy Cream Extra Thick DELUXE",
+          "price": "€2.49",
+          "page": 27
+        },
+        {
+          "name": "Cake Slices Irish Christmas DELUXE",
+          "price": "€3.39",
+          "page": 27
+        },
+        {
+          "name": "FOR 1kg x 80g Goat's Cheese DELUXE",
+          "price": "€0.99",
+          "page": 28
+        },
+        {
+          "name": "FOR 1kg 140g Stracciatella Di Burrata DELUXE",
+          "price": "€1.99",
+          "page": 28
+        },
+        {
+          "name": "FOR 1kg x 80g Burrata Goat's Cheese DELUXE",
+          "price": "€0.00",
+          "page": 28
+        },
+        {
+          "name": "FOR 1kg 250g DOP Bufala Campana na na",
+          "price": "€0.49",
+          "page": 28
+        },
+        {
+          "name": "FOR 1kg 250g French Camembert DELUXE",
+          "price": "€0.99",
+          "page": 28
+        },
+        {
+          "name": "FOR 1kg 150g Normandie Crémeux De",
+          "price": "€0.49",
+          "page": 28
+        },
+        {
+          "name": "FOR 1kg Up to 180/220g French Cheese Selection DELUXE",
+          "price": "€1.99",
+          "page": 28
+        },
+        {
+          "name": "Dimensions: x x 180cm distributed). weight capacity (when load is evenly wooden shelves, each with 150kg Metal Shelving Unit",
+          "price": "€4.99",
+          "page": 30
+        },
+        {
+          "name": "Ladder max. load: 150kg 122cm x x 129cm (L x W x H) Dimensions (unfolded/folded): x x Aluminium Step Ladder PARKSIDE",
+          "price": "€34.99",
+          "page": 30
+        },
+        {
+          "name": "25L stainless steel container with waste water drainage. workshops, the garage, DIY projects or the car. Powerful 1400W all-purpose vacuum cleaner for 1400W Wet Dry Vacuum Cleaner PARKSIDE",
+          "price": "€19.99",
+          "page": 30
+        },
+        {
+          "name": "Extendable footplate for variable cutting depths. building materials also ideal for ﬂ ush cutting. For effortless cuts in wood, plastic, metal and lightweight 850W Sabre Saw PARKSIDE",
+          "price": "€34.99",
+          "page": 30
+        },
+        {
+          "name": "cutting accuracy and a tiltable saw head. For precisely cutting wood and plastic, with a laser for improved 2000W Sliding Compound Mitre Saw PARKSIDE",
+          "price": "€119.99",
+          "page": 31
+        },
+        {
+          "name": "charger with automatic switch-off. adjustable rotation speed and quick stop. 60-minute motor technology and reduced wear. speed gearbox particularly long service life thanks to maintenance-free Cordless drill driver drill with a brushless motor",
+          "price": "€34.99",
+          "page": 31
+        },
+        {
+          "name": "Key Storage Box ABUS !\"#$€µ5 Unit Price: In sizes: M–XL.",
+          "price": "€14.99",
+          "page": 31
+        },
+        {
+          "name": "Leather Per Pair",
+          "price": "€24.99",
+          "page": 32
+        },
+        {
+          "name": "Premium Ladies' ESMARA",
+          "price": "€9.99",
+          "page": 32
+        },
+        {
+          "name": "Boots Per Boots Pair Leather",
+          "price": "€17.99",
+          "page": 32
+        },
+        {
+          "name": "In sizes: S-XL. Joggers Ladies' Premium ESMARA sizes: S–XL. Each",
+          "price": "€7.99",
+          "page": 32
+        },
+        {
+          "name": "feather filling. Extra warm duck down and Wind- and water-repellent. In sizes: S-L. Down Padded Jacket",
+          "price": "€27.99",
+          "page": 32
+        },
+        {
+          "name": "and feather filling. Extra warm duck down water-repellent. Wind-resistant and In sizes: S-XL.",
+          "price": "€39.99",
+          "page": 32
+        },
+        {
+          "name": "for ﬂ exible storage space. Height-adjustable shelves gold black. feet for customised selection sets of handles and furniture",
+          "price": "€79.99",
+          "page": 33
+        },
+        {
+          "name": "ﬂ exible storage space. Height-adjustable shelves for customising at home gold black. sets of handles and feet for Bathroom Cabinet",
+          "price": "€59.99",
+          "page": 33
+        },
+        {
+          "name": "water jet settings or dentures. Also ideal for cleaning braces and healthy gums. For effective oral hygiene",
+          "price": "€17.99",
+          "page": 33
+        },
+        {
+          "name": "Duroplast WENKO Premium Pedal Bin LIVARNO usable volume: 2.6L",
+          "price": "€5.99",
+          "page": 33
+        },
+        {
+          "name": "Toilet Seat LIVARNO 4.5cm",
+          "price": "€9.99",
+          "page": 33
+        },
+        {
+          "name": "Toilet Seat Toilet Seat LIVARNO",
+          "price": "€19.99",
+          "page": 33
+        },
+        {
+          "name": "Micro-perforated SBR M-L L-XXL). in sizes Back Brace",
+          "price": "€7.99",
+          "page": 34
+        },
+        {
+          "name": "different Massage Premium CRIVIT",
+          "price": "€9.99",
+          "page": 34
+        },
+        {
+          "name": "In sizes: Men's Trainers CRIVIT",
+          "price": "€1.74",
+          "page": 34
+        },
+        {
+          "name": "x 16.5cm 27.5L Adjustable straps. Sports Bag Assortment CRIVIT",
+          "price": "€1.99",
+          "page": 34
+        },
+        {
+          "name": "Mop VILEDA",
+          "price": "€24.99",
+          "page": 35
+        },
+        {
+          "name": "Steam Mop VILEDA",
+          "price": "€49.99",
+          "page": 35
+        },
+        {
+          "name": "Cleaning Accessories VILEDA Each",
+          "price": "€2.99",
+          "page": 35
+        },
+        {
+          "name": "Ironing Each",
+          "price": "€29.99",
+          "page": 35
+        },
+        {
+          "name": "Dryer Steel Clothes VILEDA x x 129cm Dimensions:",
+          "price": "€17.99",
+          "page": 35
+        },
+        {
+          "name": "Writing Set Drawing cotton.",
+          "price": "€7.99",
+          "page": 36
+        },
+        {
+          "name": "cotton. In sizes: years. Kids' Pyjamas LUPILU !\"#$€»",
+          "price": "€5.99",
+          "page": 36
+        },
+        {
+          "name": "!\"#$€¼",
+          "price": "€19.99",
+          "page": 36
+        },
+        {
+          "name": "extra speed wood adjustable concrete, speed drilling and as well Drill wood,",
+          "price": "€19.99",
+          "page": 37
+        },
+        {
+          "name": "wear and tear. thanks to",
+          "price": "€9.99",
+          "page": 37
+        },
+        {
+          "name": "quick stop. rotation gearbox with screwing. and plastic",
+          "price": "€19.99",
+          "page": 37
+        },
+        {
+          "name": "regard to control of battery torque levels.",
+          "price": "€19.99",
+          "page": 38
+        },
+        {
+          "name": "ladder, or stepladder,",
+          "price": "€19.99",
+          "page": 38
+        },
+        {
+          "name": "Socket and Bit Set PARKSIDE piece set Per Set",
+          "price": "€39.99",
+          "page": 38
+        },
+        {
+          "name": "Socket Set PARKSIDE piece set Maximum load: 150kg",
+          "price": "€12.99",
+          "page": 38
+        },
+        {
+          "name": "Tool Kit PARKSIDE piece set management or regard to",
+          "price": "€19.99",
+          "page": 38
+        },
+        {
+          "name": "In sizes: M-XXL. Work Trousers Men's Lined PARKSIDE",
+          "price": "€14.99",
+          "page": 39
+        },
+        {
+          "name": "safe transporting. Non-slip surface for be locked) castors of which can Platform area: x 370mm",
+          "price": "€19.99",
+          "page": 39
+        },
+        {
+          "name": "In sizes: M-XXL. Work Trousers Men's Lined PARKSIDE",
+          "price": "€0.00",
+          "page": 39
+        },
+        {
+          "name": "robust plastic wheels on each side (ø 150mm). Extendable handle with height settings. Stair Climbing Truck PARKSIDE x x 60cm (H x D",
+          "price": "€0.00",
+          "page": 39
+        },
+        {
+          "name": "SAVE robust plastic wheels on each side (ø 150mm). Extendable handle with height settings. Stair Climbing Truck PARKSIDE",
+          "price": "€19.99",
+          "page": 39
+        },
+        {
+          "name": "robust plastic wheels on each side (ø 150mm). Extendable handle with height settings. Stair Climbing Truck PARKSIDE x x 60cm",
+          "price": "€10.00",
+          "page": 39
+        },
+        {
+          "name": "Walk Lily Woodland DELUXE",
+          "price": "€9.99",
+          "page": 40
+        },
+        {
+          "name": "Lily Ilex Bouquet Gift DELUXE",
+          "price": "€12.99",
+          "page": 40
+        },
+        {
+          "name": "Gift Bag Christmas Joy",
+          "price": "€24.99",
+          "page": 40
+        },
+        {
+          "name": "Christmas Spectacular Bouquet DELUXE",
+          "price": "€39.99",
+          "page": 40
         }
       ],
       "tags": [
